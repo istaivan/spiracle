@@ -1,0 +1,12 @@
+{
+  "empty": false,
+  "x": 0,
+  "y": 0,
+  "w": 127,
+  "h": 123,
+  "base_w": 128,
+  "base_h": 128,
+  "draw": "composite at (x, y) over the untouched base",
+  "blend": "add",
+  "kind": "cinder"
+}

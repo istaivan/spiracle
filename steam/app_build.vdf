@@ -1,0 +1,1 @@
+"appbuild" { "appid" "0" "desc" "Spiracle — fill appid before steamcmd" "buildoutput" "..\steam\output\" "contentroot" "..\dist-desktop\win-unpacked\" "setlive" "" "preview" "0" "local" "" "depots" { "0" "depot_build.vdf" } }

@@ -1,0 +1,12 @@
+{
+  "empty": false,
+  "x": 0,
+  "y": 0,
+  "w": 160,
+  "h": 120,
+  "base_w": 160,
+  "base_h": 120,
+  "draw": "composite at (x, y) over the untouched base",
+  "blend": "add",
+  "kind": "rimlight"
+}

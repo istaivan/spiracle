@@ -1,0 +1,24 @@
+{
+  "event": "flourish",
+  "archetype": "flourish",
+  "blurb": "arpeggiated quote \u2014 reward / mount",
+  "source_track": "titlebgm.mp3",
+  "quoted_at": 139.42,
+  "quoted_notes": [
+    "G5",
+    "C2",
+    "A3",
+    "F2"
+  ],
+  "quoted_hz": [
+    775.2,
+    64.6,
+    215.3,
+    86.1
+  ],
+  "salience": 0.805,
+  "seconds": 1.0,
+  "seed": 8888,
+  "derived": true,
+  "excerpt": false
+}

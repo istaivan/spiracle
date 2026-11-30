@@ -1,0 +1,36 @@
+{
+  "name": "spiracle",
+  "version": "6.30.0",
+  "description": "Spiracle: The Tracheal Exodus — HMBT swarm, chitin, sectors.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:steam": "electron-builder --win dir",
+    "zip": "python tools/package_spiracle_zips.py",
+    "soundtrack": "python tools/build_soundtrack.py",
+    "capsules": "python tools/steam_capsules.py",
+    "ship": "powershell -ExecutionPolicy Bypass -File tools/ship_spiracle.ps1"
+  },
+  "build": {
+    "appId": "com.stoothoff.spiracle",
+    "productName": "Spiracle",
+    "copyright": "Copyright © 2026 Douglas P. Stoothoff",
+    "files": ["desktop/**", "live/**"],
+    "directories": { "output": "dist-desktop" },
+    "win": {
+      "target": ["portable", "dir"],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": { "artifactName": "Spiracle-v${version}-win64.exe" },
+    "asarUnpack": ["**/*.mp3", "**/*.ogg", "**/*.wav", "**/*.wasm"]
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

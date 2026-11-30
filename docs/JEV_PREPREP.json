@@ -1,0 +1,154 @@
+{
+ "game": "spiracle",
+ "at": "2026-09-19 18:47",
+ "model": "claude-sonnet-5",
+ "cap_usd": 5.0,
+ "slices": [
+  {
+   "id": "decide:ExodusCatalog.pickType",
+   "kind": "decide",
+   "file": "live/ExodusCatalog.js",
+   "fn": "pickType",
+   "line": 1311,
+   "excerpt": "\nexport function pickType(regionId, wave, layoutId) {\n  const pool = rosterFor(regionId);\n  if (wave >= 8 && Math.random() < 0.35) {\n    const start = Math.floor(pool.length * 0.55);\n    return pool[start + Math.floor(Math.random() * (pool.length - start))];\n  }\n  if (layoutId === 'CHAMBER' && Math.random() < 0.25) {\n    const heavies = pool.filter((t) => /BEETLE|GUARD|RAM|QUEEN|TITAN|HOST|COLOSS|EMPRESS/.test(t));\n    if (heavies.length) return heavies[Math.floor(Math.random() * heavies.length)];\n  }\n  return pool[Math.floor(Math.random() * pool.length)];\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 523,
+   "max_tokens": 400,
+   "worst_usd": 0.012615,
+   "score": 10.0,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "5 rolls"
+   ]
+  },
+  {
+   "id": "decide:HmbtRoster.pickType",
+   "kind": "decide",
+   "file": "live/HmbtRoster.js",
+   "fn": "pickType",
+   "line": 90,
+   "excerpt": "\nexport function pickType(regionId, wave, layoutId) {\n  if (typeof catalogPick === 'function') {\n    try { return catalogPick(regionId, wave, layoutId); } catch (e) {}\n  }\n  const pool = REGION_ROSTERS[regionId] || REGION_ROSTERS.OVERWORLD_CITY;\n  // late-wave bias toward last third of pool (heavier taxa)\n  if (wave >= 8 && Math.random() < 0.35) {\n    const start = Math.floor(pool.length * 0.55);\n    return pool[start + Math.floor(Math.random() * (pool.length - start))];\n  }\n  if (layoutId === 'CHAMBER' && Math.random() < 0.25) {\n    const heavies = pool.filter((t) => /BEETLE|GUARD|RAM|QUEEN|TITAN|HOST/.test(t));\n    if (heavies.length) return heavies[Math.floor(Math.random() * heavies.length)];\n  }\n  return pool[Math.floor(Math.random() * pool.length)];\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 590,
+   "max_tokens": 400,
+   "worst_usd": 0.01295,
+   "score": 10.0,
+   "notes": [
+    "4 branches",
+    "0 listed options",
+    "5 rolls"
+   ]
+  },
+  {
+   "id": "decide:HmbtRoster.pickFormation",
+   "kind": "decide",
+   "file": "live/HmbtRoster.js",
+   "fn": "pickFormation",
+   "line": 119,
+   "excerpt": "\nexport function pickFormation(wave, layoutId) {\n  const poly = typeof window !== 'undefined' && window.SPIRACLE_POLYGLOT;\n  const layoutCode = (LAYOUTS && LAYOUTS[layoutId] && LAYOUTS[layoutId].code) || 0;\n  if (poly && typeof poly.maxForm === 'function' && poly.maxForm(wave >>> 0) === 0) return null;\n  if (wave < 3) return null;\n  const roll = Math.random();\n  let name = null;\n  // The verb the layout answers to gets first refusal on the roll.\n  const preferred = (poly && typeof poly.preferredForm === 'function')\n    ? FORM_NAME[poly.preferredForm(wave >>> 0, layoutCode) | 0]\n    : null;\n  if (preferred && roll < 0.4) name = preferred;\n  else if (roll < 0.55) name = 'WEDGE';\n  else if (roll < 0.70) name = 'TRIAD';\n  else if (roll < 0.85) name = 'PAIR';\n  if (!name) return null;\n  if (poly && typeof poly.formationOk === 'function') {\n    const ok = poly.formationOk(wave >>> 0, layoutCode, FORM_CODE[name] || 0);\n    if (!ok) {\n      const verb = (typeof poly.conplanVerb === 'function') ? poly.conplanVerb(layoutCode) : null;\n      _lastRefusal = {\n        form: name,\n        layout: layoutId,\n        verb: verb ? verb.name : 'DEPLOY WIDE',\n        hint: verb ? verb.hint : '',\n      };\n      return null;\n    }\n  }\n  _lastRefusal = null;\n  return name;\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 756,
+   "max_tokens": 400,
+   "worst_usd": 0.01378,
+   "score": 9.05,
+   "notes": [
+    "13 branches",
+    "0 listed options",
+    "1 rolls"
+   ]
+  },
+  {
+   "id": "decide:polyglot.pickMod",
+   "kind": "decide",
+   "file": "live/polyglot.js",
+   "fn": "pickMod",
+   "line": 14,
+   "excerpt": "\nfunction pickMod(...names) {\n  const m = modules();\n  if (!m) return null;\n  for (const n of names) if (m[n]) return m[n];\n  return null;\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 375,
+   "max_tokens": 400,
+   "worst_usd": 0.011875,
+   "score": 3.2,
+   "notes": [
+    "2 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:RadioManager.isEarlyCampaign",
+   "kind": "decide",
+   "file": "live/RadioManager.js",
+   "fn": "isEarlyCampaign",
+   "line": 289,
+   "excerpt": "    isEarlyCampaign() {\n        const battle = this.game && this.game.battle;\n        const done = (battle && battle.completedObjectives) ? battle.completedObjectives.length : 0;\n        return done < 7;\n    }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 399,
+   "max_tokens": 400,
+   "worst_usd": 0.011995,
+   "score": 2.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:main.showStrategicHub",
+   "kind": "decide",
+   "file": "live/main.js",
+   "fn": "showStrategicHub",
+   "line": 724,
+   "excerpt": "\n    showStrategicHub(currentChitin) {\n        this.chitin += currentChitin;\n        this.wave++;\n        this.battle.isPaused = true;\n        this.strategicHub.show(this.chitin);\n        document.getElementById('ui-container').style.display = 'none'; // Hide all HUD in hub\n        audio.stopAmbient();\n    }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 434,
+   "max_tokens": 400,
+   "worst_usd": 0.01217,
+   "score": 2.5,
+   "notes": [
+    "0 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:World.addNarrativeLogDetail",
+   "kind": "speak",
+   "file": "live/World.js",
+   "fn": "addNarrativeLogDetail",
+   "line": 568,
+   "excerpt": "\n    addNarrativeLogDetail(group, region, wx, wz, seed) {\n        const log = FAILURE_LOGS[seed % FAILURE_LOGS.length];\n        const tex = this.textures.mech;\n        const geo = new THREE.BoxGeometry(12, 6, 12);\n        const mat = new THREE.MeshStandardMaterial({ \n            map: tex, \n            color: 0x222222,\n            metalness: 0.9,\n            roughness: 0.2\n        });\n        const mesh = new THREE.Mesh(geo, mat);\n        \n        mesh.position.y = 3;\n        mesh.rotation.z = Math.PI / 4; // Tilted, as if fallen\n        \n        mesh.userData = {\n            isNarrativeLog: true,\n            logData: log,\n            health: 300,\n            worldPos: new THREE.Vector3(wx, region.yLevel + 3, wz)\n        };\n        \n        this.destructibleObjects.push(mesh);\n        group.add(mesh);\n        \n        // Add a pulsing red emergency light\n        const light = new THREE.PointLight(0xff0000, 100, 30);\n        light.position.y = 4;\n        mesh.add(light);\n        \n        // Add a floating holographic icon (simple sprite-like box)\n        const iconGeo = new THREE.BoxGeometry(2, 2, 2);\n        const iconMat = new THREE.MeshBasicMaterial({ color: 0xff0000, transparent: true, opacity: 0.8 });\n        const icon = new THREE.Mesh(iconGeo, iconMat);\n        icon.position.y = 8;\n        mesh.add(icon);\n    }",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 772,
+   "max_tokens": 400,
+   "worst_usd": 0.01386,
+   "score": 1.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  }
+ ],
+ "roadmap_hits": [],
+ "learnings": [
+  "7 candidate places across 32 files: decide 6, speak 1",
+  "3 decisions are ROLLED (rng inside) \u2014 the cheapest, safest slices: Jev replaces a coin, the coin stays as the fallback. First candidates: decide:ExodusCatalog.pickType, decide:HmbtRoster.pickType, decide:HmbtRoster.pickFormation",
+  "worst case per question at claude-sonnet-5: $0.0119\u2013$0.0139; a $5 sweep buys 360+ questions of the dearest shape"
+ ]
+}

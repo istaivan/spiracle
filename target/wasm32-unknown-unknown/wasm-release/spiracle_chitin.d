@@ -1,0 +1,1 @@
+D:\DPS\ Phaser\ Projects\Spiracle\ The\ Tracheal\ Exodus\ 2026-03-21\target\wasm32-unknown-unknown\wasm-release\spiracle_chitin.wasm: D:\DPS\ Phaser\ Projects\Spiracle\ The\ Tracheal\ Exodus\ 2026-03-21\rust\src\lib.rs

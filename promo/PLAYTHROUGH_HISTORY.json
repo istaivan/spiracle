@@ -1,0 +1,46 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "Spiracle: The Tracheal Exodus",
+  "takes": [
+    {
+      "recordedAt": "2026-11-23T03:42:07.413Z",
+      "version": "6.30",
+      "takeN": 1,
+      "durationSec": 300,
+      "mb16": 38.38,
+      "mb43": 38.51,
+      "storeArtCount": 39,
+      "packStatus": "PACK PASS",
+      "takeSeed": "#12C3C598",
+      "runSeed": "#8CF4BC29",
+      "tracks": [
+        "bgm04",
+        "bgm18",
+        "bgm05",
+        "bgm24",
+        "bgm09",
+        "bgm22",
+        "bgm17",
+        "bgm01",
+        "bgm13",
+        "bgm25"
+      ],
+      "branches": [
+        "cordon_city",
+        "hive_tracheal",
+        "tundra",
+        "volcanic",
+        "glass",
+        "neon",
+        "amber",
+        "great_respiration"
+      ],
+      "mp4_16x9": "SpiracleTrachealExodus_Gameplay v6.30 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "SpiracleTrachealExodus_Gameplay v6.30 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\Spiracle The Tracheal Exodus 2026-03-21\\_out\\storeart-v6_30-1795405313831\\contact_sheet.jpg",
+      "musicHud": "#spiracle-music-panel 12/12 synced (12 MP3s)",
+      "visualInspection": "Pending immediate visual contact-sheet + action-still inspection",
+      "notes": "Utility v0.18 (thirdperson_3d pilot): 12 waypoints across 8 Oxygen Belts & 72 Theatres (shots=2070, kills=349, bossKills=1, scans=14, overdrives=6, victory=true, gameOvers=0)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# PLAYTHROUGH LEARNINGS — Spiracle: The Tracheal Exodus (v6.30)
+
+- **Genre & Architecture:** Third-person Three.js tactical exterminator shooter + squad commander across 72 named theatres & 8 Oxygen Belts (`CONPLAN 8888: Cordon and Incinerate`), backed by 9 polyglot Wasm modules (`live/polyitch/`) + 16 unusual house polyasset formats (`live/polyasset/`), 28 bundled Douglas P. Stoothoff MP3s (`live/music/`), and dual live 3D Sardaukar attract monitors (`TitleSceneManager`).
+- **Glaring Bug Caught & Fixed by Utility Recon (v6.30 Steam Wrap):**
+  - `live/vendor/tone.js` omitted 10 Tone.js symbols used by `live/AudioManager.js` (`AmplitudeEnvelope`, `BitCrusher`, `Filter`, `Gain`, `getContext`, `LFO`, `Noise`, `Oscillator`, `Panner3D`, `Volume`)! Re-exported all of them cleanly in `live/vendor/tone.js` — matching the exact same Steam-wrap shim gap caught in *The Vibe Shift v3.50* and motivating an automatic `auditVendorShims()` utility check!
+- **Runtime Hooks & Controls:**
+  - `window.SPIRACLE_GAME` (`GameManager`), `SPIRACLE_GAME.battle` (`TacticalBattle`), `SPIRACLE_GAME.music` (`MusicManager`), `#spiracle-music-panel` / `#smp-track-name`.
+  - Canonical boot path from `tools/smoke_page.mjs`: `SPIRACLE_GAME.startGame()`.
+  - Camera convention (`ThirdPersonCameraController`): camera looks along `(-sin(rot), 0, -cos(rot))` so setting `cameraController.rotation = Math.atan2(-dx, -dz)` smoothly frames any 3D enemy/vent/boss dead-center!
+- **Recursive Utility Upgrades Folded Back (`D:\DPS Playthrough Utility` v0.18):**
+  - Added reusable `lib/pilots/thirdperson_3d.mjs` (`pickThirdPersonTarget`, `computeThirdPersonAction`).
+  - Added `thirdperson_3d` genre, `#spiracle-music-panel`/`#smp-track-name`, and `introSlides` detection to `lib/analyze.mjs` & `lib/cdp.mjs`.
+
+- **Real Crash Bug Uncovered During Playthrough (`live/AudioManager.js:525`):** When an Active/Passive Hidden Doctrine Easter Egg fired (`EasterEggManager.js:146,154`), it passed numeric `0` as `profileKey` into `audio.playRadioMessage(text, 0)`, throwing `TypeError: profileKey.charCodeAt is not a function`. Guarded with `String(profileKey || 'A').charCodeAt(0)` — a live proof of the Utility -> Game Roadmap Deferral Feedback Loop!
+- **Real WebGL Memory/Shader Leak Uncovered (`live/Effects.js:55,101` & `live/World.js:191-202`):** `createExplosion()` and `createMuzzleFlash()` added/removed dynamic `THREE.PointLight` instances on every bullet & explosion, triggering continuous `MeshStandardMaterial` WebGL shader recompilation (ballooning Chrome RAM to `6.00 GB` OOM in WP02 -> stalling headless capture). Meanwhile `World.js` never unloaded/disposed old chunks on sector travel. In `tools/record_take.mjs`, disabling per-shot `PointLight` allocation, capping particle pool, and disposing far `world.chunks` between waypoints keeps peak RAM `< 1.8 GB` and accelerates capture 4×; **Roadmap Deferral Candidate for future Spiracle versions:** pool a fixed pair of reusable flash `PointLight`s (toggle `.intensity` instead of `scene.add/remove`) and unload/dispose chunks beyond `visibleRadius + 2` in `World.js`!

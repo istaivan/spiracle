@@ -1,0 +1,32 @@
+const T = globalThis.Tone;
+if (!T) {
+  throw new Error('Tone UMD not loaded — include vendor/Tone.umd.js before modules');
+}
+export const start = (...a) => T.start(...a);
+export const now = (...a) => T.now(...a);
+export const getContext = (...a) => T.getContext(...a);
+export const getDestination = (...a) => T.getDestination(...a);
+export const Transport = T.Transport;
+export const AmplitudeEnvelope = T.AmplitudeEnvelope;
+export const BitCrusher = T.BitCrusher;
+export const Filter = T.Filter;
+export const Gain = T.Gain;
+export const LFO = T.LFO;
+export const Noise = T.Noise;
+export const Oscillator = T.Oscillator;
+export const Panner3D = T.Panner3D;
+export const Volume = T.Volume;
+export const Loop = T.Loop;
+export const Part = T.Part;
+export const AMSynth = T.AMSynth;
+export const MembraneSynth = T.MembraneSynth;
+export const Distortion = T.Distortion;
+export const MonoSynth = T.MonoSynth;
+export const NoiseSynth = T.NoiseSynth;
+export const Panner = T.Panner;
+export const FMSynth = T.FMSynth;
+export const PolySynth = T.PolySynth;
+export const Synth = T.Synth;
+export const Frequency = T.Frequency;
+export const Destination = T.Destination;
+export default T;

@@ -1,0 +1,80 @@
+module Incinerate
+
+// Incineration stricture — may you cordon this theatre.
+//
+// WHY GRAIN: a ruleset that cannot be mutated by the code that reads it.
+// `provide let` so the ABI is Grain numbers (tagged immediates). Twin:
+// live/polyglot.js mayIncinerate. Never `/` across the ABI.
+//
+// v5.52: the stricture now reads the BELT LAW as well as the theme. A cordon
+// is a fire in a lung; the thinner the theatre breathes, the more suit
+// oxygen the stricture demands before it will authorise one, and the more
+// chitin the overmap charges to warp into it.
+
+provide let mayIncinerate = (oxygen: Number, themeCode: Number) => {
+  if (themeCode == 4) {
+    if (oxygen > 20) 1 else 0
+  } else {
+    if (themeCode == 15) {
+      if (oxygen > 20) 1 else 0
+    } else {
+      if (oxygen > 5) 1 else 0
+    }
+  }
+}
+
+// beltO2 is the theatre partial pressure ×100 from the Odin cadastre.
+// Under 86 the theatre is a recycler belt and the stricture is severe.
+provide let mayIncinerateBelt = (oxygen: Number, themeCode: Number, beltO2: Number) => {
+  if (beltO2 < 82) {
+    if (oxygen > 35) 1 else 0
+  } else {
+    if (beltO2 < 86) {
+      if (oxygen > 28) 1 else 0
+    } else {
+      mayIncinerate(oxygen, themeCode)
+    }
+  }
+}
+
+provide let cordonCost = (themeCode: Number) => {
+  if (themeCode == 4) {
+    200
+  } else {
+    if (themeCode == 15) {
+      180
+    } else {
+      150
+    }
+  }
+}
+
+// Warping into a thin belt costs more: the drop has to carry its own air.
+provide let cordonCostBelt = (themeCode: Number, beltO2: Number) => {
+  let base = cordonCost(themeCode)
+  if (beltO2 < 82) {
+    base + 120
+  } else {
+    if (beltO2 < 86) {
+      base + 80
+    } else {
+      if (beltO2 < 96) {
+        base + 40
+      } else {
+        base
+      }
+    }
+  }
+}
+
+provide let ventHeat = (oxygen: Number, heatSink: Number) => {
+  if (heatSink > 3) {
+    40
+  } else {
+    if (oxygen > 50) {
+      80
+    } else {
+      120
+    }
+  }
+}

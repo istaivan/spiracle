@@ -1,0 +1,69 @@
+{
+  "game": "Spiracle: The Tracheal Exodus",
+  "version": "6.30",
+  "takeN": 1,
+  "phaseMarks": {
+    "Cordon_Belt_City_Ruins": 0,
+    "Squad_Reinforcements_R_Plasma_Core": 26,
+    "Sector_Boss_1": 52,
+    "Hive_Tracheal_Belt": 78,
+    "72_Theatre_Strategic_Overmap_M_Tech_Tree_T_Frost_Tundra": 104,
+    "Volcanic_Magma_Belt": 128,
+    "Glass_Switchbacks_Hemolymph": 154,
+    "Neon_Fungal_Belt": 180,
+    "Amber_Boneyard_Belt": 206,
+    "The_Great_Respiration_Climax": 234,
+    "Title_Screen_3D_Sardaukar_Monitors_CONPLAN_Briefing_Line_Tally": 262,
+    "Battle_Records": 284
+  },
+  "chapters": [
+    {
+      "startSec": 0,
+      "label": "Cordon Belt (City Ruins) — Opening Exterminator Sortie & V-Scan"
+    },
+    {
+      "startSec": 26,
+      "label": "Squad Reinforcements [R] & Plasma Core — Chitin Harvest Assault"
+    },
+    {
+      "startSec": 52,
+      "label": "Sector Boss #1 — Cooling Vents Scan [V] & Thermal Shield Breach"
+    },
+    {
+      "startSec": 78,
+      "label": "Hive / Tracheal Belt — Oxygen Law Drain & Energy Overload [Q]"
+    },
+    {
+      "startSec": 104,
+      "label": "72-Theatre Strategic Overmap [M], Tech Tree [T] & Frost Tundra"
+    },
+    {
+      "startSec": 128,
+      "label": "Volcanic Magma Belt — Sector Boss #2 Siege & Kinetic Repel [F]"
+    },
+    {
+      "startSec": 154,
+      "label": "Glass Switchbacks / Hemolymph — Sight-Lock Missiles & Mk 6 Drones"
+    },
+    {
+      "startSec": 180,
+      "label": "Neon / Fungal Belt — Squad Blitz & Orbital Strategic Hub"
+    },
+    {
+      "startSec": 206,
+      "label": "Amber / Boneyard Belt — Assistor Drones Mk 8 Hyper-Mix & Boss #3"
+    },
+    {
+      "startSec": 234,
+      "label": "The Great Respiration Climax — Apex Boss Termination & Victory!"
+    },
+    {
+      "startSec": 262,
+      "label": "Title Screen (3D Sardaukar Monitors) & CONPLAN Briefing / Line Tally"
+    },
+    {
+      "startSec": 284,
+      "label": "Battle Records — High Score Hall Finale"
+    }
+  ]
+}

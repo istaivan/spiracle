@@ -1,0 +1,1 @@
+"DepotBuildConfig" { "DepotID" "0" "contentroot" "..\dist-desktop\win-unpacked\" "FileMapping" { "LocalPath" "*" "DepotPath" "." "recursive" "1" } "FileExclusion" "*.pdb" }

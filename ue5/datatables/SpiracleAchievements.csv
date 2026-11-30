@@ -1,0 +1,9 @@
+Name,AchievementId,Title,Description,Threshold
+Chitin1K,ACH_CHITIN_1K,First Harvest,Collect 1000 chitin,1000
+Chitin10K,ACH_CHITIN_10K,Exterminator,Collect 10000 chitin,10000
+Chitin50K,ACH_CHITIN_50K,Cordon Accountant,Collect 50000 chitin,50000
+Sectors72,ACH_SECTORS,Full Cartography,Visit all 72 sectors,72
+Mastery3,ACH_MASTERY,Tracheal Master,Earn SPIRACLE MASTERY stars,3
+Eggs48,ACH_EGGS,Hidden Doctrine,Trigger 24 hidden discoveries,24
+Bosses16,ACH_BOSSES,Incineration Record,Defeat 16 named HMBT engines,16
+Polyglot,ACH_KERNEL,Kernel Whistle,A grafted language answered in combat,1

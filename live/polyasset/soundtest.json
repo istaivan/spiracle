@@ -1,0 +1,13 @@
+{
+  "title": "SPIRACLE FIELD AUDIO",
+  "subtitle": "CONPLAN 8888 · ornaments quote the score · the track is untouched",
+  "footer": "F3 service mode. Esc / Backspace exit. Pickup sting, V-scan pulse, suit toll, cordon flourish.",
+  "openKey": "F3",
+  "entries": [
+    { "kind": "ornament", "id": "orn-sting", "label": "STING", "file": "./polyasset/invented/ornament_sting.wav", "house": "./polyasset/invented/ornament_sting.gld", "note": "chitin harvest" },
+    { "kind": "ornament", "id": "orn-pulse", "label": "PULSE", "file": "./polyasset/invented/ornament_pulse.wav", "house": "./polyasset/invented/ornament_pulse.gld", "note": "V-scan" },
+    { "kind": "ornament", "id": "orn-toll", "label": "TOLL", "file": "./polyasset/invented/ornament_toll.wav", "house": "./polyasset/invented/ornament_toll.gld", "note": "suit fail" },
+    { "kind": "ornament", "id": "orn-flourish", "label": "FLOURISH", "file": "./polyasset/invented/ornament_flourish.wav", "house": "./polyasset/invented/ornament_flourish.gld", "note": "cordon clear" },
+    { "kind": "sfx", "id": "pickup-tick", "label": "PICKUP TICK", "file": "./polyasset/invented/pickup_tick.wav", "house": "./polyasset/invented/pickup_tick.doa", "note": "IMA ADPCM" }
+  ]
+}

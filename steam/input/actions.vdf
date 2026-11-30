@@ -1,0 +1,19 @@
+"In Game Actions"
+{
+	"actions" { "GameControls" {
+		"title" "#Set_Game"
+		"StickPadGyro" { "Move" { "title" "#Action_Move" "input_mode" "joystick_move" } }
+		"Button" {
+			"Jump" { "title" "#Action_Jump" }
+			"Cast" { "title" "#Action_Cast" }
+			"Confirm" { "title" "#Action_Confirm" }
+		}
+	} }
+	"localization" { "english" {
+		"Set_Game" "Estate"
+		"Action_Move" "Walk"
+		"Action_Jump" "Jump"
+		"Action_Cast" "Cast"
+		"Action_Confirm" "Begin"
+	} }
+}

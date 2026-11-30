@@ -1,0 +1,21 @@
+# Extra-language Wasm modules ride inside the itch zip.
+# The live/ JS client stays the game. Additive only.
+#
+# Each language is here because Spiracle has a job it is good at:
+#   clang   the dual-path kernel (chitin, spawn, mix, millioxygen tick)
+#   zig     swarm LOD + spatial cell (SoA, no allocator)
+#   rust    the chitin ledger, harvest total, gland multiplier
+#   go      binomial namer hash and pick
+#   as      V-scan range and radio decrypt step
+#   wat     THE MIX + session egg slot
+#   d       CONPLAN formation legality and squad cap
+#   grain   incineration stricture and cordon cost
+#   odin    the cadastre + theatre O2 baseline
+graft = true
+canvas_id = "#game-canvas"
+title = "SPIRACLE: THE TRACHEAL EXODUS"
+wasm_opt = true
+wasm_opt_level = "Oz"
+
+[clang]
+kernel_glob = "tools/wasm/*_kernel.c"

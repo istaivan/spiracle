@@ -1,0 +1,207 @@
+{
+  "album": "Spiracle (Original Soundtrack)",
+  "artist": "Douglas P. Stoothoff",
+  "year": 2026,
+  "genre": "Soundtrack",
+  "copyright": "© 2026 Douglas P. Stoothoff",
+  "parent_game": "Spiracle",
+  "note": "Valve soundtrack app. Copy never re-encode.",
+  "tracks": [
+    {
+      "n": 1,
+      "id": "titlebgm",
+      "title": "Stuttering Bob Dropped The Rocket Launcher Pt. II",
+      "serial": 441,
+      "src": "titlebgm.mp3"
+    },
+    {
+      "n": 2,
+      "id": "bgm01",
+      "title": "Rumbling Cave",
+      "serial": 376,
+      "src": "bgm01.mp3"
+    },
+    {
+      "n": 3,
+      "id": "bgm02",
+      "title": "Inexorable Death-Snail",
+      "serial": 342,
+      "src": "bgm02.mp3"
+    },
+    {
+      "n": 4,
+      "id": "bgm03",
+      "title": "The Death Knight - Intro",
+      "serial": 344,
+      "src": "bgm03.mp3"
+    },
+    {
+      "n": 5,
+      "id": "bgm04",
+      "title": "Wandering The Aubergine Threads Of Madness",
+      "serial": 347,
+      "src": "bgm04.mp3"
+    },
+    {
+      "n": 6,
+      "id": "bgm05",
+      "title": "Palisandbox",
+      "serial": 345,
+      "src": "bgm05.mp3"
+    },
+    {
+      "n": 7,
+      "id": "bgm06",
+      "title": "Waiting For The Righting Of The Gömböc",
+      "serial": 363,
+      "src": "bgm06.mp3"
+    },
+    {
+      "n": 8,
+      "id": "bgm07",
+      "title": "The Hero's Fall",
+      "serial": 384,
+      "src": "bgm07.mp3"
+    },
+    {
+      "n": 9,
+      "id": "bgm08",
+      "title": "Moments Before Disaster (Acoustic)",
+      "serial": 370,
+      "src": "bgm08.mp3"
+    },
+    {
+      "n": 10,
+      "id": "bgm09",
+      "title": "Moments Before Disaster (Electro Final)",
+      "serial": 371,
+      "src": "bgm09.mp3"
+    },
+    {
+      "n": 11,
+      "id": "bgm10",
+      "title": "Dwarvenhome Buddy Castle",
+      "serial": 545,
+      "src": "bgm10.mp3"
+    },
+    {
+      "n": 12,
+      "id": "bgm11",
+      "title": "Stratospheric Starkness",
+      "serial": 522,
+      "src": "bgm11.mp3"
+    },
+    {
+      "n": 13,
+      "id": "bgm12",
+      "title": "Oh That's Really Not Good",
+      "serial": 512,
+      "src": "bgm12.mp3"
+    },
+    {
+      "n": 14,
+      "id": "bgm13",
+      "title": "Dark Forest Walk",
+      "serial": 241,
+      "src": "bgm13.mp3"
+    },
+    {
+      "n": 15,
+      "id": "bgm14",
+      "title": "Radiant Reverie",
+      "serial": 251,
+      "src": "bgm14.mp3"
+    },
+    {
+      "n": 16,
+      "id": "bgm15",
+      "title": "Xuberance 5",
+      "serial": 229,
+      "src": "bgm15.mp3"
+    },
+    {
+      "n": 17,
+      "id": "bgm16",
+      "title": "皆さん、なぜそんなにキュンキュンするのですか? / Why So Squeamish, Gentlemen",
+      "serial": 225,
+      "src": "bgm16.mp3"
+    },
+    {
+      "n": 18,
+      "id": "bgm17",
+      "title": "See, But I'm Harmless! (Very Slight Alpha)",
+      "serial": 228,
+      "src": "bgm17.mp3"
+    },
+    {
+      "n": 19,
+      "id": "bgm18",
+      "title": "The Adventures Of Runch Bleak",
+      "serial": 235,
+      "src": "bgm18.mp3"
+    },
+    {
+      "n": 20,
+      "id": "bgm19",
+      "title": "Action: Meander!",
+      "serial": 236,
+      "src": "bgm19.mp3"
+    },
+    {
+      "n": 21,
+      "id": "bgm20",
+      "title": "Zero-Sum Games",
+      "serial": 231,
+      "src": "bgm20.mp3"
+    },
+    {
+      "n": 22,
+      "id": "bgm21",
+      "title": "Hell Is Locked From The Inside",
+      "serial": 211,
+      "src": "bgm21.mp3"
+    },
+    {
+      "n": 23,
+      "id": "bgm22",
+      "title": "We Have Titrated Our Relational Connection",
+      "serial": 210,
+      "src": "bgm22.mp3"
+    },
+    {
+      "n": 24,
+      "id": "bgm23",
+      "title": "Toxoplasma of Rage",
+      "serial": 212,
+      "src": "bgm23.mp3"
+    },
+    {
+      "n": 25,
+      "id": "bgm24",
+      "title": "Contains : Squirrel",
+      "serial": 213,
+      "src": "bgm24.mp3"
+    },
+    {
+      "n": 26,
+      "id": "bgm25",
+      "title": "Wrangling Psychofauna In The Cognitive Wild West",
+      "serial": 218,
+      "src": "bgm25.mp3"
+    },
+    {
+      "n": 27,
+      "id": "bgm26",
+      "title": "Nowhere Without Complicity",
+      "serial": 196,
+      "src": "bgm26.mp3"
+    },
+    {
+      "n": 28,
+      "id": "hiscorebgm",
+      "title": "Bobbing and Weaving",
+      "serial": 521,
+      "src": "hiscorebgm.mp3"
+    }
+  ]
+}

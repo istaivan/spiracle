@@ -1,0 +1,43 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "Spiracle: The Tracheal Exodus",
+  "slug": "SpiracleTrachealExodus",
+  "versionLastRecorded": "6.30",
+  "genre": "thirdperson_3d",
+  "engine": "Three.js",
+  "pilot": "lib/pilots/thirdperson_3d.mjs",
+  "recorder": "tools/record_take.mjs",
+  "targetSecs": 300,
+  "musicHud": {
+    "panelId": "spiracle-music-panel",
+    "trackId": "smp-track-name",
+    "bundledTracks": 28,
+    "gameplayTracks": 26,
+    "splashTrack": "music/titlebgm.mp3",
+    "highscoreTrack": "music/hiscorebgm.mp3"
+  },
+  "primarySources": [
+    "ROADMAP.md",
+    "AGENTS.md",
+    "BATCH_NOTE_v6.30.md",
+    "live/lore.js",
+    "live/SectorDoctrine.js"
+  ],
+  "secondarySources": [
+    "live/main.js introSlides (CONPLAN 8888, Targeting Proficiency, Assistor Drones, Squad Doctrine, Engagement Commands, 72 Theatres, Metabolic Harvest, Hidden Doctrine, Battle Records, HOW THIS WAS MADE)"
+  ],
+  "sceneCatalog": [
+    "wp01_cordon_city",
+    "wp02_squad_plasma",
+    "wp03_boss1_vents",
+    "wp04_hive_tracheal",
+    "wp05_overmap_tundra",
+    "wp06_volcanic_boss2",
+    "wp07_glass_homing",
+    "wp08_neon_hub",
+    "wp09_amber_apex_mk8",
+    "wp10_great_respiration",
+    "wp11_title_briefings",
+    "wp12_battle_records"
+  ]
+}

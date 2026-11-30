@@ -1,0 +1,3488 @@
+{
+  "version": 1,
+  "project": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21",
+  "entries": [
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_3.webp",
+      "source_sha": "3749643671d90a37af28fba44e0892bae98d70423a2bfad6c322946eaddd98e2",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_3.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 51300,
+      "doi_bytes": 311476,
+      "tld_bytes": 3375888,
+      "qoi_bytes": 770121,
+      "png_bytes": 668812,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3375888,
+        "ratio": 0.8176502046130952,
+        "unique_tiles": 13061
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_2.webp",
+      "source_sha": "8fb377ba80a68e0b8cfcac97fb417f153c83fd3323b3534f1308898b20a38020",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_2.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_2.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_2.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_2.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 62834,
+      "doi_bytes": 1184027,
+      "tld_bytes": 3936784,
+      "qoi_bytes": 1184025,
+      "png_bytes": 991480,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3936784,
+        "ratio": 0.9535008990575397,
+        "unique_tiles": 15252
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mantis_stalker-png.webp",
+      "source_sha": "304596649e99df569022bbcb6513aedbe42a1c7f886959741ab8f8a6be289a15",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mantis_stalker-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mantis_stalker-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mantis_stalker-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mantis_stalker-png.png",
+      "w": 844,
+      "h": 733,
+      "src_bytes": 95292,
+      "doi_bytes": 272702,
+      "tld_bytes": 1446208,
+      "qoi_bytes": 656989,
+      "png_bytes": 517908,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2474608,
+        "tld_bytes": 1446208,
+        "ratio": 0.5844190271752132,
+        "unique_tiles": 5573
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_quartz_vein.webp",
+      "source_sha": "81040ae1ddfa31e76f70c047bd5e49e21bbf62de06bb689edb8cbd4017ba86c7",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_quartz_vein.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_quartz_vein.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_quartz_vein.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_quartz_vein.png",
+      "w": 750,
+      "h": 750,
+      "src_bytes": 142500,
+      "doi_bytes": 657051,
+      "tld_bytes": 1843736,
+      "qoi_bytes": 989700,
+      "png_bytes": 873562,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2250000,
+        "tld_bytes": 1843736,
+        "ratio": 0.8194382222222222,
+        "unique_tiles": 7133
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_cartel_uniform.webp",
+      "source_sha": "7c4ce9da9ac66fd5e7754e2a3787547342b6b0ce092a075e55f8e44ba426828f",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_cartel_uniform.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_cartel_uniform.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_cartel_uniform.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_cartel_uniform.png",
+      "w": 954,
+      "h": 1024,
+      "src_bytes": 123694,
+      "doi_bytes": 1277333,
+      "tld_bytes": 3345168,
+      "qoi_bytes": 1277331,
+      "png_bytes": 1203203,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3907584,
+        "tld_bytes": 3345168,
+        "ratio": 0.8560706564465409,
+        "unique_tiles": 12947
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_mercenary_female_tough-webp.webp",
+      "source_sha": "b325dece12939dcbd99d0d0d929363e3db35746e2bce194262e414561ad2bbb1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_mercenary_female_tough-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_mercenary_female_tough-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_mercenary_female_tough-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_mercenary_female_tough-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 59222,
+      "doi_bytes": 964725,
+      "tld_bytes": 2844688,
+      "qoi_bytes": 964723,
+      "png_bytes": 719264,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2844688,
+        "ratio": 0.6782264709472656,
+        "unique_tiles": 10984
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\relic_data_core_v3.webp",
+      "source_sha": "3716486c6a4c3e09bf4f94d4c4d864a81efbeffb2cde968fb2846cd0dc4bf0d4",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\relic_data_core_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\relic_data_core_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\relic_data_core_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\relic_data_core_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 92024,
+      "doi_bytes": 518418,
+      "tld_bytes": 2774032,
+      "qoi_bytes": 1003182,
+      "png_bytes": 921911,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2774032,
+        "ratio": 0.6613807678222656,
+        "unique_tiles": 10708
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_military_ventilator_fan.webp",
+      "source_sha": "65dd88d708e2dcd96d5ecdb6a58a9c8976fa8038ba15b97546e9745d40665a67",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_ventilator_fan.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_ventilator_fan.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_ventilator_fan.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_ventilator_fan.png",
+      "w": 917,
+      "h": 924,
+      "src_bytes": 109350,
+      "doi_bytes": 658706,
+      "tld_bytes": 3077704,
+      "qoi_bytes": 1124197,
+      "png_bytes": 984121,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3389232,
+        "tld_bytes": 3077704,
+        "ratio": 0.9080830111364463,
+        "unique_tiles": 11918
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_right_2.webp",
+      "source_sha": "84e0bf0c8bea0883ffb0bc9974fb3a790fbdc1502a699f7c59c0a19c32cfcb01",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_2.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_2.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_2.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_2.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 142472,
+      "doi_bytes": 1451210,
+      "tld_bytes": 4098320,
+      "qoi_bytes": 1451208,
+      "png_bytes": 1476358,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 4098320,
+        "ratio": 0.9926254030257936,
+        "unique_tiles": 15883
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\web_weaver_spider.webp",
+      "source_sha": "11ac7dcd4ca28b37c1e9607213f8f1e9551110c6785657350e6a5778b7a8c49e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\web_weaver_spider.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\web_weaver_spider.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\web_weaver_spider.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\web_weaver_spider.png",
+      "w": 876,
+      "h": 583,
+      "src_bytes": 79558,
+      "doi_bytes": 282674,
+      "tld_bytes": 1398476,
+      "qoi_bytes": 597798,
+      "png_bytes": 477269,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2042832,
+        "tld_bytes": 1398476,
+        "ratio": 0.6845770968929408,
+        "unique_tiles": 5400
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_fleshy_pod.webp",
+      "source_sha": "ecdef553eaaea2454eb4822e0648e94d5f9fe728ad76accb8019c0f04edb1cde",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_fleshy_pod.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_fleshy_pod.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_fleshy_pod.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_fleshy_pod.png",
+      "w": 683,
+      "h": 985,
+      "src_bytes": 76806,
+      "doi_bytes": 374042,
+      "tld_bytes": 2320224,
+      "qoi_bytes": 840463,
+      "png_bytes": 697124,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2691020,
+        "tld_bytes": 2320224,
+        "ratio": 0.8622098683770466,
+        "unique_tiles": 8980
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_outpost_dry_earth.webp",
+      "source_sha": "ff0009bc535be7f3062d285987d987c05892da1b790cac9e855c88a48bf48624",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_outpost_dry_earth.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_outpost_dry_earth.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_outpost_dry_earth.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_outpost_dry_earth.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 281146,
+      "doi_bytes": 651117,
+      "tld_bytes": 2956560,
+      "qoi_bytes": 1328968,
+      "png_bytes": 1026829,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2956560,
+        "ratio": 0.7048988342285156,
+        "unique_tiles": 11421
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_sandstone_arch.webp",
+      "source_sha": "2c69a4309e47e991d8ec897a7d7dcecf9650583b5aa459c3245548c54abc812c",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sandstone_arch.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sandstone_arch.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sandstone_arch.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sandstone_arch.png",
+      "w": 966,
+      "h": 632,
+      "src_bytes": 44294,
+      "doi_bytes": 252011,
+      "tld_bytes": 1726654,
+      "qoi_bytes": 539650,
+      "png_bytes": 458191,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2442048,
+        "tld_bytes": 1726654,
+        "ratio": 0.7070516222449355,
+        "unique_tiles": 6670
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mortar_shell_bug.webp",
+      "source_sha": "a530538839841c3cccd2769e82f0579eff0f6c29d0e8dd5fe054c92b3ab2712b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mortar_shell_bug.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mortar_shell_bug.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mortar_shell_bug.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mortar_shell_bug.png",
+      "w": 748,
+      "h": 772,
+      "src_bytes": 117308,
+      "doi_bytes": 414900,
+      "tld_bytes": 1870156,
+      "qoi_bytes": 865944,
+      "png_bytes": 801127,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2309824,
+        "tld_bytes": 1870156,
+        "ratio": 0.8096530298412347,
+        "unique_tiles": 7234
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_lava_v3.webp",
+      "source_sha": "5fd71e113405fc4a99680efa34d285daad9e4e85a71ab745b0e3b47f11004905",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 97294,
+      "doi_bytes": 731620,
+      "tld_bytes": 2904336,
+      "qoi_bytes": 1246749,
+      "png_bytes": 1175683,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2904336,
+        "ratio": 0.6924476623535156,
+        "unique_tiles": 11217
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_mycelial_network.webp",
+      "source_sha": "5cccd5a8e6cf18bebcdc68f144e57716aa8d548afcb13729f5f7cafd77c16cfb",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mycelial_network.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mycelial_network.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mycelial_network.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mycelial_network.png",
+      "w": 896,
+      "h": 877,
+      "src_bytes": 119232,
+      "doi_bytes": 830608,
+      "tld_bytes": 2696528,
+      "qoi_bytes": 1261327,
+      "png_bytes": 1111814,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3143168,
+        "tld_bytes": 2696528,
+        "ratio": 0.8579013275777814,
+        "unique_tiles": 10437
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_1.webp",
+      "source_sha": "b0ead4fbc0da5b1954574397a2463dafd2ad1c0a20035b615e41cb9002fae2ed",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_1.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_1.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_1.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_left_1.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 74982,
+      "doi_bytes": 1115060,
+      "tld_bytes": 3771920,
+      "qoi_bytes": 1115058,
+      "png_bytes": 960823,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3771920,
+        "ratio": 0.9135703435019841,
+        "unique_tiles": 14608
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_orifice_v3.webp",
+      "source_sha": "f65f735a96bfe96a23c61eecd233d7f7c2fbfb5a2a39966f0423597aff428d5c",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_orifice_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_orifice_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_orifice_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_orifice_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 69240,
+      "doi_bytes": 1406296,
+      "tld_bytes": 4125712,
+      "qoi_bytes": 1406294,
+      "png_bytes": 1201809,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4125712,
+        "ratio": 0.9836463928222656,
+        "unique_tiles": 15988
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_command-png.webp",
+      "source_sha": "9b8800d7c0e0c7b3e551be648b166d502bcc0cca9f07194324d74cc64db4346b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command-png.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 90618,
+      "doi_bytes": 491483,
+      "tld_bytes": 2699792,
+      "qoi_bytes": 1031417,
+      "png_bytes": 883376,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2699792,
+        "ratio": 0.6436805725097656,
+        "unique_tiles": 10418
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_toxic_bloom.webp",
+      "source_sha": "4354c01589814b25b253d38d82a07582e2041d46bd73767fb8416881a1c12cee",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_toxic_bloom.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_toxic_bloom.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_toxic_bloom.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_toxic_bloom.png",
+      "w": 1008,
+      "h": 816,
+      "src_bytes": 116626,
+      "doi_bytes": 551396,
+      "tld_bytes": 2707320,
+      "qoi_bytes": 1167406,
+      "png_bytes": 1071203,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3290112,
+        "tld_bytes": 2707320,
+        "ratio": 0.8228656045751634,
+        "unique_tiles": 10475
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_commander_male_senior-webp.webp",
+      "source_sha": "ae88cf83b87f3e30184db12389f6b5395c0c8d9c6b3c605f84f02a0801fb007f",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_male_senior-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_male_senior-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_male_senior-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_male_senior-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 108904,
+      "doi_bytes": 1323583,
+      "tld_bytes": 3304976,
+      "qoi_bytes": 1323581,
+      "png_bytes": 1145627,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3304976,
+        "ratio": 0.7879676818847656,
+        "unique_tiles": 12782
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_analyst_uniform.webp",
+      "source_sha": "346beef7ddcf5c600460830fb08b1dad8b74d662b1a7991876bace37d2d9ccf6",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_uniform.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_uniform.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_uniform.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_uniform.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 52586,
+      "doi_bytes": 448948,
+      "tld_bytes": 2705680,
+      "qoi_bytes": 1022702,
+      "png_bytes": 706631,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2705680,
+        "ratio": 0.6450843811035156,
+        "unique_tiles": 10441
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\stealth_phasm_mantis.webp",
+      "source_sha": "c67527ddf9e19b5d5ef1d9687ceed038b657eac9f89055e8648e0fd842d71f37",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\stealth_phasm_mantis.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\stealth_phasm_mantis.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\stealth_phasm_mantis.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\stealth_phasm_mantis.png",
+      "w": 869,
+      "h": 795,
+      "src_bytes": 78770,
+      "doi_bytes": 269321,
+      "tld_bytes": 1516088,
+      "qoi_bytes": 642269,
+      "png_bytes": 541768,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2763420,
+        "tld_bytes": 1516088,
+        "ratio": 0.5486274254365967,
+        "unique_tiles": 5837
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_weathered_boulder.webp",
+      "source_sha": "885c56e5279b2910ae01bcaecef9082a86a0d4de3a6d14330df9f22e59b61d96",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_weathered_boulder.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_weathered_boulder.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_weathered_boulder.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_weathered_boulder.png",
+      "w": 886,
+      "h": 654,
+      "src_bytes": 185706,
+      "doi_bytes": 735816,
+      "tld_bytes": 2089516,
+      "qoi_bytes": 1175703,
+      "png_bytes": 998301,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2317776,
+        "tld_bytes": 2089516,
+        "ratio": 0.9015176617585133,
+        "unique_tiles": 8091
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\ground_texture-png.webp",
+      "source_sha": "0513638fffef8909eb4a5d3d11b21c0859596842b70833be6ac2dd7349af35cf",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\ground_texture-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\ground_texture-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\ground_texture-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\ground_texture-png.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 126296,
+      "doi_bytes": 1617578,
+      "tld_bytes": 4227088,
+      "qoi_bytes": 1617576,
+      "png_bytes": 1554338,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4227088,
+        "ratio": 1.0078163146972656,
+        "unique_tiles": 16384
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_highway_segment.webp",
+      "source_sha": "fc33eca0aee639eed5ea68411c699d92224ad015cc0f802194866adbf7845197",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_highway_segment.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_highway_segment.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_highway_segment.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_highway_segment.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 223424,
+      "doi_bytes": 899061,
+      "tld_bytes": 2997264,
+      "qoi_bytes": 1554536,
+      "png_bytes": 1393662,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2997264,
+        "ratio": 0.7146034240722656,
+        "unique_tiles": 11580
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_road_sign_rusted.webp",
+      "source_sha": "ae8481363ec99def4865a2b2e505d301fe6ab425bd6448e3eb80ff6fb9dcd64b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_road_sign_rusted.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_road_sign_rusted.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_road_sign_rusted.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_road_sign_rusted.png",
+      "w": 573,
+      "h": 808,
+      "src_bytes": 81820,
+      "doi_bytes": 418764,
+      "tld_bytes": 1316832,
+      "qoi_bytes": 667608,
+      "png_bytes": 587013,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1851936,
+        "tld_bytes": 1316832,
+        "ratio": 0.7110569695713027,
+        "unique_tiles": 5087
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_cavern_fungus.webp",
+      "source_sha": "d1e9865fe2c3a3df391def8ac88309d7d1d21a1d25770fa657ec334dd56b2d8f",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_fungus.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_fungus.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_fungus.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_fungus.png",
+      "w": 1004,
+      "h": 975,
+      "src_bytes": 80262,
+      "doi_bytes": 339589,
+      "tld_bytes": 2123304,
+      "qoi_bytes": 886154,
+      "png_bytes": 716647,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3915600,
+        "tld_bytes": 2123304,
+        "ratio": 0.5422678516702422,
+        "unique_tiles": 8174
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\city_ruins_bg-png.webp",
+      "source_sha": "22affa8570d7d16f3c822188b83638b9610b571861cb5a429b5554452040025b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\city_ruins_bg-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\city_ruins_bg-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\city_ruins_bg-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\city_ruins_bg-png.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 139176,
+      "doi_bytes": 1591035,
+      "tld_bytes": 4021008,
+      "qoi_bytes": 1591033,
+      "png_bytes": 1477422,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 4021008,
+        "ratio": 0.9739002046130952,
+        "unique_tiles": 15581
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_city_girder_twisted.webp",
+      "source_sha": "1cb6cba375095479e2b2f723369f8b80601750db547bd5cbbe5c49f1759cab9e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_girder_twisted.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_girder_twisted.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_girder_twisted.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_girder_twisted.png",
+      "w": 1024,
+      "h": 824,
+      "src_bytes": 144806,
+      "doi_bytes": 557667,
+      "tld_bytes": 1810960,
+      "qoi_bytes": 913454,
+      "png_bytes": 853086,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3375104,
+        "tld_bytes": 1810960,
+        "ratio": 0.5365642066140777,
+        "unique_tiles": 6971
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_spore_mound.webp",
+      "source_sha": "ea4502a5284dea6da21f25c8ad380387f44c3246c98fac9b65bc44512ad751bf",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_spore_mound.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_spore_mound.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_spore_mound.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_spore_mound.png",
+      "w": 679,
+      "h": 849,
+      "src_bytes": 46960,
+      "doi_bytes": 362727,
+      "tld_bytes": 1715230,
+      "qoi_bytes": 671344,
+      "png_bytes": 533922,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2305884,
+        "tld_bytes": 1715230,
+        "ratio": 0.7438492135770923,
+        "unique_tiles": 6629
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_glow_moss.webp",
+      "source_sha": "576af5fedeb76b268db9dcf3bfbc01fc04da84d59fd1072790d77cf5b9a12ef5",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_glow_moss.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_glow_moss.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_glow_moss.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_glow_moss.png",
+      "w": 767,
+      "h": 695,
+      "src_bytes": 60076,
+      "doi_bytes": 462040,
+      "tld_bytes": 1677136,
+      "qoi_bytes": 764580,
+      "png_bytes": 623327,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2132260,
+        "tld_bytes": 1677136,
+        "ratio": 0.7865532345961562,
+        "unique_tiles": 6486
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\allied_apc.webp",
+      "source_sha": "1e1ac4d6c246a47a13143d769a21389c7c2706d582978121a8fb9ed6de2c7101",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_apc.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_apc.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_apc.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_apc.png",
+      "w": 910,
+      "h": 598,
+      "src_bytes": 70402,
+      "doi_bytes": 297674,
+      "tld_bytes": 1775836,
+      "qoi_bytes": 621916,
+      "png_bytes": 543050,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2176720,
+        "tld_bytes": 1775836,
+        "ratio": 0.8158311588077475,
+        "unique_tiles": 6870
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mountain_peak_bg-png.webp",
+      "source_sha": "d5355c77bb1649b75a4b64deab4eb937bceb6c7b7e20fc76d882666c030e0d7c",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mountain_peak_bg-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mountain_peak_bg-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mountain_peak_bg-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\mountain_peak_bg-png.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 27354,
+      "doi_bytes": 276652,
+      "tld_bytes": 3089168,
+      "qoi_bytes": 577807,
+      "png_bytes": 461277,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3089168,
+        "ratio": 0.7482057601686508,
+        "unique_tiles": 11941
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\beetle_tank-png.webp",
+      "source_sha": "761b25d630b3c9b8749deca2eb06cf33a4765fa2e187ba41254e6be3e1ad677a",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\beetle_tank-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\beetle_tank-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\beetle_tank-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\beetle_tank-png.png",
+      "w": 895,
+      "h": 862,
+      "src_bytes": 110516,
+      "doi_bytes": 446924,
+      "tld_bytes": 2114704,
+      "qoi_bytes": 875975,
+      "png_bytes": 765842,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3085960,
+        "tld_bytes": 2114704,
+        "ratio": 0.6852661732491672,
+        "unique_tiles": 8166
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\infra_ruined_v3.webp",
+      "source_sha": "8e226899b4946e8c5a2aec4b9fac8f7ebf982bff5eb4972ec583fe1ef6d6cdbf",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_ruined_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_ruined_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_ruined_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_ruined_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 79276,
+      "doi_bytes": 737366,
+      "tld_bytes": 2715664,
+      "qoi_bytes": 1076499,
+      "png_bytes": 810942,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2715664,
+        "ratio": 0.6474647521972656,
+        "unique_tiles": 10480
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_peaks_obsidian_rock.webp",
+      "source_sha": "c574f6f2a3fdaa2153dc112f97040fc60c4ae4962e7c72c61319c494363a7451",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_obsidian_rock.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_obsidian_rock.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_obsidian_rock.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_obsidian_rock.png",
+      "w": 1024,
+      "h": 1010,
+      "src_bytes": 121040,
+      "doi_bytes": 1134037,
+      "tld_bytes": 3737616,
+      "qoi_bytes": 1134035,
+      "png_bytes": 1136951,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4136960,
+        "tld_bytes": 3737616,
+        "ratio": 0.9034692141089109,
+        "unique_tiles": 14473
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_street_lamp_flickering.webp",
+      "source_sha": "6e70894418d46c62f141fe57a81ab6b02fd20f7c509b531f096191f62f955e13",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_street_lamp_flickering.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_street_lamp_flickering.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_street_lamp_flickering.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_street_lamp_flickering.png",
+      "w": 275,
+      "h": 982,
+      "src_bytes": 34014,
+      "doi_bytes": 140058,
+      "tld_bytes": 693682,
+      "qoi_bytes": 287638,
+      "png_bytes": 222809,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1080200,
+        "tld_bytes": 693682,
+        "ratio": 0.6421792260692465,
+        "unique_tiles": 2676
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\allied_tank.webp",
+      "source_sha": "f48e53cf6186f0a9b68054d502055d7ff15d9df08acdc9cb66f2cab160d144cf",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_tank.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_tank.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_tank.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_tank.png",
+      "w": 889,
+      "h": 634,
+      "src_bytes": 78038,
+      "doi_bytes": 357262,
+      "tld_bytes": 1682192,
+      "qoi_bytes": 665385,
+      "png_bytes": 639386,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2254504,
+        "tld_bytes": 1682192,
+        "ratio": 0.7461472678691189,
+        "unique_tiles": 6501
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_sedimentary_rock.webp",
+      "source_sha": "d2a33d023c6aa93e87dc24e27d6436cb6f1e61222653cce0becf985de549d43b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sedimentary_rock.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sedimentary_rock.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sedimentary_rock.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_sedimentary_rock.png",
+      "w": 795,
+      "h": 858,
+      "src_bytes": 159286,
+      "doi_bytes": 719260,
+      "tld_bytes": 2379632,
+      "qoi_bytes": 1117835,
+      "png_bytes": 1122162,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2728440,
+        "tld_bytes": 2379632,
+        "ratio": 0.8721584495169401,
+        "unique_tiles": 9211
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_swarmer_mite.webp",
+      "source_sha": "92818c7cbc625bd4ec4f2a729a336aa5c256877c1c39e6d2a017c0bb60b127cd",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_swarmer_mite.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_swarmer_mite.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_swarmer_mite.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_swarmer_mite.png",
+      "w": 832,
+      "h": 489,
+      "src_bytes": 43430,
+      "doi_bytes": 156399,
+      "tld_bytes": 1035888,
+      "qoi_bytes": 391921,
+      "png_bytes": 276955,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1627392,
+        "tld_bytes": 1035888,
+        "ratio": 0.6365325625294951,
+        "unique_tiles": 3996
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_transformer_box_rusted.webp",
+      "source_sha": "f4e9fbd7ce6566ec6ac42666b9e489de89166dfc2a809b759cf43e48f723f505",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_transformer_box_rusted.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_transformer_box_rusted.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_transformer_box_rusted.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_transformer_box_rusted.png",
+      "w": 735,
+      "h": 608,
+      "src_bytes": 49934,
+      "doi_bytes": 322689,
+      "tld_bytes": 1555376,
+      "qoi_bytes": 695426,
+      "png_bytes": 413647,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1787520,
+        "tld_bytes": 1555376,
+        "ratio": 0.8701306838524884,
+        "unique_tiles": 6021
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_vanguard_masked-webp.webp",
+      "source_sha": "60a2ee94fadcc94d4bfb7033873811208e8ddc87993a4dd0febf79b648e14019",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard_masked-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard_masked-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard_masked-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard_masked-webp.png",
+      "w": 943,
+      "h": 1024,
+      "src_bytes": 52550,
+      "doi_bytes": 1025346,
+      "tld_bytes": 3142928,
+      "qoi_bytes": 1025344,
+      "png_bytes": 700190,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3862528,
+        "tld_bytes": 3142928,
+        "ratio": 0.8136971434252386,
+        "unique_tiles": 12159
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\scorpion_stalker.webp",
+      "source_sha": "d4accfe330fe55ce6b60214cd5497b78a37adb37573eaa9f6a940888f9620613",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\scorpion_stalker.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\scorpion_stalker.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\scorpion_stalker.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\scorpion_stalker.png",
+      "w": 909,
+      "h": 789,
+      "src_bytes": 78598,
+      "doi_bytes": 254494,
+      "tld_bytes": 1917500,
+      "qoi_bytes": 638172,
+      "png_bytes": 521346,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2868804,
+        "tld_bytes": 1917500,
+        "ratio": 0.6683970044659726,
+        "unique_tiles": 7402
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\giant_wasp-png.webp",
+      "source_sha": "9dbcd77b8897c0b3822251870be6e46fc379f63e33754050cfdae1228a893198",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\giant_wasp-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\giant_wasp-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\giant_wasp-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\giant_wasp-png.png",
+      "w": 934,
+      "h": 733,
+      "src_bytes": 116088,
+      "doi_bytes": 395062,
+      "tld_bytes": 1495592,
+      "qoi_bytes": 784665,
+      "png_bytes": 749847,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2738488,
+        "tld_bytes": 1495592,
+        "ratio": 0.5461378687801444,
+        "unique_tiles": 5758
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\allied_soldier.webp",
+      "source_sha": "469f9c6c00b6d2ecca68be020c0d38b8aa5439e4e7707f64ff17857cb166f205",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_soldier.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_soldier.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_soldier.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\allied_soldier.png",
+      "w": 820,
+      "h": 972,
+      "src_bytes": 90096,
+      "doi_bytes": 417842,
+      "tld_bytes": 2212924,
+      "qoi_bytes": 853428,
+      "png_bytes": 710918,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3188160,
+        "tld_bytes": 2212924,
+        "ratio": 0.6941069456990866,
+        "unique_tiles": 8546
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_scout-png.webp",
+      "source_sha": "afa11f818611ea2001c5df0c10d746c181d60f5f5845353e6a2852334d3c94f0",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_scout-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_scout-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_scout-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_scout-png.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 78308,
+      "doi_bytes": 393685,
+      "tld_bytes": 2420752,
+      "qoi_bytes": 856778,
+      "png_bytes": 710422,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2420752,
+        "ratio": 0.5771522521972656,
+        "unique_tiles": 9328
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_swarm_intercept.webp",
+      "source_sha": "e60481d2234a6c8d6d4308e3ff930daa284badd0b65f6878ebed02804fca39b6",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_swarm_intercept.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_swarm_intercept.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_swarm_intercept.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_swarm_intercept.png",
+      "w": 574,
+      "h": 757,
+      "src_bytes": 50342,
+      "doi_bytes": 144775,
+      "tld_bytes": 1338240,
+      "qoi_bytes": 461725,
+      "png_bytes": 331932,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1738072,
+        "tld_bytes": 1338240,
+        "ratio": 0.7699565955840725,
+        "unique_tiles": 5174
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\subterranean_cavern_bg-webp.webp",
+      "source_sha": "cda8320a15718fd1f3ad611c6795307baa6b293a29b0acec889cc00e185f0340",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\subterranean_cavern_bg-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\subterranean_cavern_bg-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\subterranean_cavern_bg-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\subterranean_cavern_bg-webp.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 29684,
+      "doi_bytes": 253482,
+      "tld_bytes": 2941712,
+      "qoi_bytes": 597385,
+      "png_bytes": 419995,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 2941712,
+        "ratio": 0.7124914744543651,
+        "unique_tiles": 11365
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\texture_corroded_waste-webp.webp",
+      "source_sha": "34d2f0e7164e7271c17fbafc806d764d34ce6695ea68dae34d95eaa16357f2bf",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_corroded_waste-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_corroded_waste-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_corroded_waste-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_corroded_waste-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 325288,
+      "doi_bytes": 2323208,
+      "tld_bytes": 4226832,
+      "qoi_bytes": 2323206,
+      "png_bytes": 2413508,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4226832,
+        "ratio": 1.0077552795410156,
+        "unique_tiles": 16383
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_city_rubble.webp",
+      "source_sha": "7f7269996dbc6c8a9201d105cfa8c54266db1bc22f2ce46d42daec7d3263e9a8",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_rubble.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_rubble.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_rubble.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_city_rubble.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 251456,
+      "doi_bytes": 1555997,
+      "tld_bytes": 2939152,
+      "qoi_bytes": 1555995,
+      "png_bytes": 1360199,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2939152,
+        "ratio": 0.7007484436035156,
+        "unique_tiles": 11353
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_power_pole.webp",
+      "source_sha": "33fd2475123172c1608c6957ed5a4e2e8108a30566d57ff6fec6fa4958e385b9",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_power_pole.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_power_pole.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_power_pole.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_power_pole.png",
+      "w": 1024,
+      "h": 948,
+      "src_bytes": 152598,
+      "doi_bytes": 534307,
+      "tld_bytes": 1960464,
+      "qoi_bytes": 1085739,
+      "png_bytes": 791139,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3883008,
+        "tld_bytes": 1960464,
+        "ratio": 0.5048828125,
+        "unique_tiles": 7539
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_military_crate_stack_damaged.webp",
+      "source_sha": "a4c812ae8685709310c7fd98605fb1f3172c9e48cbee38481a164335b3da24e3",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_crate_stack_damaged.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_crate_stack_damaged.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_crate_stack_damaged.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_crate_stack_damaged.png",
+      "w": 1024,
+      "h": 891,
+      "src_bytes": 56594,
+      "doi_bytes": 479222,
+      "tld_bytes": 3231504,
+      "qoi_bytes": 784326,
+      "png_bytes": 699661,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3649536,
+        "tld_bytes": 3231504,
+        "ratio": 0.8854561237373737,
+        "unique_tiles": 12511
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\command_center_bg-png.webp",
+      "source_sha": "a773a65e0ef7b4d91cda1236b8604b822fbc8a132a63f468a6ff1f9f1724c5e1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\command_center_bg-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\command_center_bg-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\command_center_bg-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\command_center_bg-png.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 113384,
+      "doi_bytes": 1334092,
+      "tld_bytes": 3885840,
+      "qoi_bytes": 1334090,
+      "png_bytes": 1253168,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3885840,
+        "ratio": 0.941162109375,
+        "unique_tiles": 15053
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_hive_growth.webp",
+      "source_sha": "d96c882fea75edad3fdf67315b346fd03e741d17869dd3c94fa3cb0c1eafcde2",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_growth.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_growth.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_growth.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_growth.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 189008,
+      "doi_bytes": 1965700,
+      "tld_bytes": 4071440,
+      "qoi_bytes": 1965698,
+      "png_bytes": 1816326,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4071440,
+        "ratio": 0.9707069396972656,
+        "unique_tiles": 15776
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_egg_cluster_v3.webp",
+      "source_sha": "9108f9ca7e78b22ae31af3f034c8b8e13931c47418665f4aff078dd81f2c1209",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_egg_cluster_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_egg_cluster_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_egg_cluster_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_egg_cluster_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 33722,
+      "doi_bytes": 332524,
+      "tld_bytes": 2059536,
+      "qoi_bytes": 715573,
+      "png_bytes": 611017,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2059536,
+        "ratio": 0.4910316467285156,
+        "unique_tiles": 7917
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_industrial_pipes_rusted.webp",
+      "source_sha": "28abdf19a6e48e98bd40a73c0f6e9830edb4a7bc5c4b719e7a811de920e35b9b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_industrial_pipes_rusted.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_industrial_pipes_rusted.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_industrial_pipes_rusted.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_industrial_pipes_rusted.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 174400,
+      "doi_bytes": 1590666,
+      "tld_bytes": 3494928,
+      "qoi_bytes": 1590664,
+      "png_bytes": 1427062,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3494928,
+        "ratio": 0.8332557678222656,
+        "unique_tiles": 13524
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_ice_boulder.webp",
+      "source_sha": "16aa5b6fe7208046988336c79d9be6fa5850a643465c77e98a98ed187a5610b6",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_ice_boulder.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_ice_boulder.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_ice_boulder.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_ice_boulder.png",
+      "w": 814,
+      "h": 835,
+      "src_bytes": 57798,
+      "doi_bytes": 352558,
+      "tld_bytes": 2300860,
+      "qoi_bytes": 716686,
+      "png_bytes": 579266,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2718760,
+        "tld_bytes": 2300860,
+        "ratio": 0.8462902205417175,
+        "unique_tiles": 8904
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_cavern_tablet.webp",
+      "source_sha": "c745ae89c67d6fe6f9f56c7a6e3402a77b771f6e501c83186b4225e7f684a3ee",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_tablet.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_tablet.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_tablet.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_cavern_tablet.png",
+      "w": 773,
+      "h": 553,
+      "src_bytes": 110156,
+      "doi_bytes": 488169,
+      "tld_bytes": 1550364,
+      "qoi_bytes": 773674,
+      "png_bytes": 750761,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1709876,
+        "tld_bytes": 1550364,
+        "ratio": 0.906711363864982,
+        "unique_tiles": 6003
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\texture_alien_flesh-webp.webp",
+      "source_sha": "47c05e1339a95dbd0fc9d761e9b0a2897cf3acf0f0506e4667f7f62d466992fc",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_alien_flesh-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_alien_flesh-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_alien_flesh-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_alien_flesh-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 246172,
+      "doi_bytes": 2205125,
+      "tld_bytes": 4227088,
+      "qoi_bytes": 2205123,
+      "png_bytes": 2279838,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4227088,
+        "ratio": 1.0078163146972656,
+        "unique_tiles": 16384
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_command_uniform.webp",
+      "source_sha": "6ba79f8b598bc64553d33c8f23b0d2a2159c612445351b7a38cc60e7432c587f",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command_uniform.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command_uniform.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command_uniform.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_command_uniform.png",
+      "w": 1024,
+      "h": 997,
+      "src_bytes": 55346,
+      "doi_bytes": 333177,
+      "tld_bytes": 2569744,
+      "qoi_bytes": 775764,
+      "png_bytes": 605187,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4083712,
+        "tld_bytes": 2569744,
+        "ratio": 0.6292667063691073,
+        "unique_tiles": 9913
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_chitin_roots_entangled_red.webp",
+      "source_sha": "96a15365d3b1217fc978c7721b8476796f9510fdeea3955b1b7fe003e749c94e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_chitin_roots_entangled_red.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_chitin_roots_entangled_red.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_chitin_roots_entangled_red.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_chitin_roots_entangled_red.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 265622,
+      "doi_bytes": 706475,
+      "tld_bytes": 3219728,
+      "qoi_bytes": 1547856,
+      "png_bytes": 1332452,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3219728,
+        "ratio": 0.7676429748535156,
+        "unique_tiles": 12449
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_commander_female_stern-webp.webp",
+      "source_sha": "50d317b5983ffeac368211978c0e240a2bc187b017eecadcf3d7e9f504049078",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_female_stern-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_female_stern-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_female_stern-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_commander_female_stern-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 67232,
+      "doi_bytes": 443073,
+      "tld_bytes": 2611984,
+      "qoi_bytes": 954801,
+      "png_bytes": 740331,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2611984,
+        "ratio": 0.6227455139160156,
+        "unique_tiles": 10075
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_mutated_cactus.webp",
+      "source_sha": "a1b3446ec03de317b166d5283cd6afe576ace92da1313e05bfd15d13ed003a66",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mutated_cactus.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mutated_cactus.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mutated_cactus.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_mutated_cactus.png",
+      "w": 667,
+      "h": 893,
+      "src_bytes": 70612,
+      "doi_bytes": 335744,
+      "tld_bytes": 1789584,
+      "qoi_bytes": 736430,
+      "png_bytes": 572107,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2382524,
+        "tld_bytes": 1789584,
+        "ratio": 0.7511294744565008,
+        "unique_tiles": 6917
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\texture_mech_hull-webp.webp",
+      "source_sha": "c25124688d5ffbb239f21421c58f99caef2903be3a6274ae7184d87d6589b087",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_mech_hull-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_mech_hull-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_mech_hull-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_mech_hull-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 84046,
+      "doi_bytes": 959413,
+      "tld_bytes": 3821072,
+      "qoi_bytes": 959411,
+      "png_bytes": 1042123,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3821072,
+        "ratio": 0.9110145568847656,
+        "unique_tiles": 14798
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\cracked_glass_overlay.webp",
+      "source_sha": "952b40bb6abe92f7901578ac8d10f08d4a97cf39dad2ae80fbcfeeccbde75973",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\cracked_glass_overlay.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\cracked_glass_overlay.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\cracked_glass_overlay.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\cracked_glass_overlay.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 202480,
+      "doi_bytes": 451249,
+      "tld_bytes": 2461200,
+      "qoi_bytes": 974963,
+      "png_bytes": 690813,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2461200,
+        "ratio": 0.5867958068847656,
+        "unique_tiles": 9486
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_alien_crystal_cluster_gold.webp",
+      "source_sha": "e78c5c3380106f372d0c7dc344c4123f6eef8fdc6bc4c25445f51c6c9bf32e8a",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_alien_crystal_cluster_gold.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_alien_crystal_cluster_gold.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_alien_crystal_cluster_gold.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_alien_crystal_cluster_gold.png",
+      "w": 890,
+      "h": 969,
+      "src_bytes": 93600,
+      "doi_bytes": 545364,
+      "tld_bytes": 2609872,
+      "qoi_bytes": 1133495,
+      "png_bytes": 998820,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3449640,
+        "tld_bytes": 2609872,
+        "ratio": 0.7565635834463886,
+        "unique_tiles": 10088
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\player_suit_texture-webp.webp",
+      "source_sha": "263caa4bbb9884c9f29095346a117168ad8d7dd30671d259c6d827519a882142",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\player_suit_texture-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\player_suit_texture-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\player_suit_texture-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\player_suit_texture-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 137196,
+      "doi_bytes": 1651503,
+      "tld_bytes": 4148752,
+      "qoi_bytes": 1651501,
+      "png_bytes": 1511223,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4148752,
+        "ratio": 0.9891395568847656,
+        "unique_tiles": 16078
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_pulsing_veins.webp",
+      "source_sha": "8c5950c347bccfaf09f73e6dd5f0c487c22312e0bfd2bb0cdba9dc146b052d6a",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_pulsing_veins.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_pulsing_veins.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_pulsing_veins.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_pulsing_veins.png",
+      "w": 1024,
+      "h": 1001,
+      "src_bytes": 141658,
+      "doi_bytes": 449766,
+      "tld_bytes": 2520336,
+      "qoi_bytes": 1072796,
+      "png_bytes": 867808,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4100096,
+        "tld_bytes": 2520336,
+        "ratio": 0.6147017045454546,
+        "unique_tiles": 9719
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\infra_tanker_v3.webp",
+      "source_sha": "8965a422d94a08e827f8cf9aa71ccd282b6063e2c2042d52d7300f04517356fc",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_tanker_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_tanker_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_tanker_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\infra_tanker_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 184440,
+      "doi_bytes": 929581,
+      "tld_bytes": 3534608,
+      "qoi_bytes": 1573669,
+      "png_bytes": 1522601,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3534608,
+        "ratio": 0.8427162170410156,
+        "unique_tiles": 13679
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_right_1.webp",
+      "source_sha": "333b33802147e386ce0fb997a7fb0fe675b8fbc4b39fc853f559c020ef2bea0e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_1.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_1.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_1.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_1.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 161886,
+      "doi_bytes": 1523288,
+      "tld_bytes": 3973136,
+      "qoi_bytes": 1523286,
+      "png_bytes": 1502190,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3973136,
+        "ratio": 0.9623054625496031,
+        "unique_tiles": 15394
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_payphone_stall.webp",
+      "source_sha": "3d35c7dc1d149303b955571803cc1ea69d507165c1e9a779dfbb3ec8763e6d1e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_payphone_stall.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_payphone_stall.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_payphone_stall.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_payphone_stall.png",
+      "w": 467,
+      "h": 948,
+      "src_bytes": 51604,
+      "doi_bytes": 622283,
+      "tld_bytes": 1606122,
+      "qoi_bytes": 622281,
+      "png_bytes": 468142,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1770864,
+        "tld_bytes": 1606122,
+        "ratio": 0.9069708345756647,
+        "unique_tiles": 6219
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_civilian_female_brave-webp.webp",
+      "source_sha": "cccc3d045219ac17807bc9f71f48fa7f17ac477b8eec5365f59e0e0d458749d3",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_female_brave-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_female_brave-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_female_brave-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_female_brave-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 91108,
+      "doi_bytes": 1342843,
+      "tld_bytes": 3157776,
+      "qoi_bytes": 1342841,
+      "png_bytes": 951636,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3157776,
+        "ratio": 0.7528724670410156,
+        "unique_tiles": 12207
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_military_paneling.webp",
+      "source_sha": "dc5ca463e7427d7e370049c082be26f36a03a8d984ee333e545b378ee2c24f5e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_paneling.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_paneling.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_paneling.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_military_paneling.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 316410,
+      "doi_bytes": 2189680,
+      "tld_bytes": 4216592,
+      "qoi_bytes": 2189678,
+      "png_bytes": 2099071,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4216592,
+        "ratio": 1.0053138732910156,
+        "unique_tiles": 16343
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_rock_v3.webp",
+      "source_sha": "70a73a0ea4669b77593456aed790bbf67266273d78008b552eaa2747ccbb8593",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_rock_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_rock_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_rock_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_rock_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 263962,
+      "doi_bytes": 1972261,
+      "tld_bytes": 4216592,
+      "qoi_bytes": 1972259,
+      "png_bytes": 1848900,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4216592,
+        "ratio": 1.0053138732910156,
+        "unique_tiles": 16343
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_right_3.webp",
+      "source_sha": "4734f999d5b259c30e44288ef09f631df2c966f16c46c3a346f23829225cce90",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\battle_scene_right_3.png",
+      "w": 1152,
+      "h": 896,
+      "src_bytes": 55518,
+      "doi_bytes": 332309,
+      "tld_bytes": 3002640,
+      "qoi_bytes": 798464,
+      "png_bytes": 690581,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3002640,
+        "ratio": 0.7272484188988095,
+        "unique_tiles": 11603
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_signals_male_tech-webp.webp",
+      "source_sha": "3edf2b24b78843f260431aebb9f34334a483e60b38e55dc1a7d32acd38d338f1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_male_tech-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_male_tech-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_male_tech-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_male_tech-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 87508,
+      "doi_bytes": 1169730,
+      "tld_bytes": 3366416,
+      "qoi_bytes": 1169728,
+      "png_bytes": 970897,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3366416,
+        "ratio": 0.8026161193847656,
+        "unique_tiles": 13022
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_heavy-png.webp",
+      "source_sha": "04e2bb62a0fa4839027c37f483a18ff3ac03a5581318f78403471681a8e6caf1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_heavy-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_heavy-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_heavy-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_heavy-png.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 95662,
+      "doi_bytes": 492166,
+      "tld_bytes": 3178512,
+      "qoi_bytes": 1104749,
+      "png_bytes": 984877,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3178512,
+        "ratio": 0.7578163146972656,
+        "unique_tiles": 12288
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_vanguard-png.webp",
+      "source_sha": "c356918adaae82655396fb4879717b053cd5575c6ebddc643388778f7bd85ce9",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_vanguard-png.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 106684,
+      "doi_bytes": 1326007,
+      "tld_bytes": 3205392,
+      "qoi_bytes": 1326005,
+      "png_bytes": 1157680,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3205392,
+        "ratio": 0.7642250061035156,
+        "unique_tiles": 12393
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_nest_bg-png.webp",
+      "source_sha": "b90c0e3537bd36e7dd4e1d69442433cf2c5de854d1140604f28a7184f154479d",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_nest_bg-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_nest_bg-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_nest_bg-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_nest_bg-png.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 57486,
+      "doi_bytes": 339856,
+      "tld_bytes": 3643920,
+      "qoi_bytes": 1094046,
+      "png_bytes": 871918,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 3643920,
+        "ratio": 0.882568359375,
+        "unique_tiles": 14108
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_analyst_female_young-webp.webp",
+      "source_sha": "8a9116bc6f1d3d57ba886ea8619d8ea485a0e57683cbfc6f4c0d3346e822defa",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_female_young-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_female_young-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_female_young-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_analyst_female_young-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 79892,
+      "doi_bytes": 1266544,
+      "tld_bytes": 3158544,
+      "qoi_bytes": 1266542,
+      "png_bytes": 941727,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3158544,
+        "ratio": 0.7530555725097656,
+        "unique_tiles": 12210
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\military_outpost_bg-webp.webp",
+      "source_sha": "59fe6ea5f45d7e4160edb9cff477a0b91bc7404aa41313b9d13ea508263d2788",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\military_outpost_bg-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\military_outpost_bg-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\military_outpost_bg-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\military_outpost_bg-webp.png",
+      "w": 1344,
+      "h": 768,
+      "src_bytes": 163454,
+      "doi_bytes": 1805050,
+      "tld_bytes": 4148240,
+      "qoi_bytes": 1805048,
+      "png_bytes": 1637018,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4128768,
+        "tld_bytes": 4148240,
+        "ratio": 1.0047161768353174,
+        "unique_tiles": 16078
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_peaks_ice_spire.webp",
+      "source_sha": "2415eed4d465ca6a411d2a9451f2a323d2b6a507580eb8f8124336323392cfda",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_ice_spire.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_ice_spire.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_ice_spire.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_peaks_ice_spire.png",
+      "w": 466,
+      "h": 939,
+      "src_bytes": 71578,
+      "doi_bytes": 346999,
+      "tld_bytes": 1261940,
+      "qoi_bytes": 587092,
+      "png_bytes": 557918,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1750296,
+        "tld_bytes": 1261940,
+        "ratio": 0.7209866216914168,
+        "unique_tiles": 4875
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_magma_vent.webp",
+      "source_sha": "6421c92e778b681654c3923050f31a216e434df278a7071e552ab6181f8f5ff8",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_magma_vent.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_magma_vent.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_magma_vent.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_magma_vent.png",
+      "w": 811,
+      "h": 735,
+      "src_bytes": 70104,
+      "doi_bytes": 337961,
+      "tld_bytes": 1892960,
+      "qoi_bytes": 760350,
+      "png_bytes": 658054,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2384340,
+        "tld_bytes": 1892960,
+        "ratio": 0.7939136197018881,
+        "unique_tiles": 7321
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_basalt_columns.webp",
+      "source_sha": "fe7211c2a53e12072b9918d7f91e4abe02e6aa5ba877767aad2bfa2a307c5d24",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_basalt_columns.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_basalt_columns.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_basalt_columns.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_geologic_basalt_columns.png",
+      "w": 660,
+      "h": 463,
+      "src_bytes": 43452,
+      "doi_bytes": 209296,
+      "tld_bytes": 1161132,
+      "qoi_bytes": 388010,
+      "png_bytes": 311747,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1222320,
+        "tld_bytes": 1161132,
+        "ratio": 0.9499410956214412,
+        "unique_tiles": 4498
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\texture_chitin_armor-webp.webp",
+      "source_sha": "1f5a408e6ea335663f336ce27fdc8b5e4691c10ceea7b4b5e0e263c5221e678c",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_chitin_armor-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_chitin_armor-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_chitin_armor-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\texture_chitin_armor-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 131740,
+      "doi_bytes": 1443758,
+      "tld_bytes": 3659536,
+      "qoi_bytes": 1443756,
+      "png_bytes": 1461359,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3659536,
+        "ratio": 0.8725013732910156,
+        "unique_tiles": 14167
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_concrete_barrier.webp",
+      "source_sha": "ada022f69dd173858be59ce81fb0f846f6e635e4c1a1579b71c9a03efcb6b059",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_concrete_barrier.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_concrete_barrier.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_concrete_barrier.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_concrete_barrier.png",
+      "w": 1024,
+      "h": 716,
+      "src_bytes": 135652,
+      "doi_bytes": 637644,
+      "tld_bytes": 2736656,
+      "qoi_bytes": 972907,
+      "png_bytes": 1003371,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2932736,
+        "tld_bytes": 2736656,
+        "ratio": 0.9331409305167597,
+        "unique_tiles": 10600
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_chitinous_ribs.webp",
+      "source_sha": "c41f2901cf684ea6e2c7d39a658f945f1ed7d906819a9be2bbc55484d9ed217b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_chitinous_ribs.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_chitinous_ribs.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_chitinous_ribs.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_biologic_chitinous_ribs.png",
+      "w": 746,
+      "h": 779,
+      "src_bytes": 128066,
+      "doi_bytes": 493943,
+      "tld_bytes": 1918216,
+      "qoi_bytes": 942998,
+      "png_bytes": 820999,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2324536,
+        "tld_bytes": 1918216,
+        "ratio": 0.8252038256236943,
+        "unique_tiles": 7421
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_billboard_destroyed.webp",
+      "source_sha": "09afe8246f3e09e70689ae66a47034c827d4ed8b9552124e1a2671c06e312b20",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_billboard_destroyed.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_billboard_destroyed.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_billboard_destroyed.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_billboard_destroyed.png",
+      "w": 962,
+      "h": 769,
+      "src_bytes": 132496,
+      "doi_bytes": 1042270,
+      "tld_bytes": 2343874,
+      "qoi_bytes": 1042268,
+      "png_bytes": 863724,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2959112,
+        "tld_bytes": 2343874,
+        "ratio": 0.7920869504094472,
+        "unique_tiles": 9064
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_spire_v3.webp",
+      "source_sha": "4a502c2f17990714c3158522e75c2ae0bc7d3d86eef00b839812ce03244630f1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_spire_v3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_spire_v3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_spire_v3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hive_spire_v3.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 86582,
+      "doi_bytes": 1264856,
+      "tld_bytes": 4190480,
+      "qoi_bytes": 1264854,
+      "png_bytes": 1072694,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 4190480,
+        "ratio": 0.9990882873535156,
+        "unique_tiles": 16241
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_lava_fissure.webp",
+      "source_sha": "30290595c50ab31e6f1cbbda38122ad01d06cc04e5717b41f562d3f44dedd96c",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_fissure.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_fissure.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_fissure.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_lava_fissure.png",
+      "w": 1015,
+      "h": 1024,
+      "src_bytes": 196968,
+      "doi_bytes": 532522,
+      "tld_bytes": 2388240,
+      "qoi_bytes": 1523344,
+      "png_bytes": 855002,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4157440,
+        "tld_bytes": 2388240,
+        "ratio": 0.5744496613300493,
+        "unique_tiles": 9202
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\dragonfly_interceptor-png.webp",
+      "source_sha": "0ab98a747d7547b4e970f886d8cf41bcbd98ba0094adae89a25d2fd5122ff3e6",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\dragonfly_interceptor-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\dragonfly_interceptor-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\dragonfly_interceptor-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\dragonfly_interceptor-png.png",
+      "w": 765,
+      "h": 450,
+      "src_bytes": 56234,
+      "doi_bytes": 177864,
+      "tld_bytes": 702160,
+      "qoi_bytes": 328626,
+      "png_bytes": 312558,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1377000,
+        "tld_bytes": 702160,
+        "ratio": 0.509920116194626,
+        "unique_tiles": 2700
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_guardrail_broken.webp",
+      "source_sha": "adaf726da6329491f81ef8f992e39295f30403c749d361b24cc5b9533dcc67e6",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_guardrail_broken.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_guardrail_broken.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_guardrail_broken.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_infra_guardrail_broken.png",
+      "w": 1024,
+      "h": 621,
+      "src_bytes": 97418,
+      "doi_bytes": 751077,
+      "tld_bytes": 1617936,
+      "qoi_bytes": 751075,
+      "png_bytes": 731960,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 2543616,
+        "tld_bytes": 1617936,
+        "ratio": 0.6360771437198067,
+        "unique_tiles": 6242
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\parasite_drone-png.webp",
+      "source_sha": "02a7f56e6f04293d5be4187b4834d4613e7c00bfc24d64ccf60a13a2c4196f00",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\parasite_drone-png.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\parasite_drone-png.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\parasite_drone-png.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\parasite_drone-png.png",
+      "w": 865,
+      "h": 490,
+      "src_bytes": 46874,
+      "doi_bytes": 160698,
+      "tld_bytes": 895964,
+      "qoi_bytes": 403250,
+      "png_bytes": 325549,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 1695400,
+        "tld_bytes": 895964,
+        "ratio": 0.5284676182611773,
+        "unique_tiles": 3447
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_signals_uniform.webp",
+      "source_sha": "2ccd5cffc31fb9e54a2850513dae7ee6cd22f1a6cf5e7149e23035b239208b24",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_uniform.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_uniform.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_uniform.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_signals_uniform.png",
+      "w": 844,
+      "h": 969,
+      "src_bytes": 80916,
+      "doi_bytes": 402762,
+      "tld_bytes": 2447896,
+      "qoi_bytes": 864384,
+      "png_bytes": 693603,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3271344,
+        "tld_bytes": 2447896,
+        "ratio": 0.7482844971363452,
+        "unique_tiles": 9461
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_hive_sludge_pool.webp",
+      "source_sha": "beaa8e9365c5d4c776c2600428415f451013115cbca6d248aa8c54ff6df7f04d",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_sludge_pool.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_sludge_pool.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_sludge_pool.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\terrain_hive_sludge_pool.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 135158,
+      "doi_bytes": 1639484,
+      "tld_bytes": 3979280,
+      "qoi_bytes": 1639482,
+      "png_bytes": 1402052,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3979280,
+        "ratio": 0.9487342834472656,
+        "unique_tiles": 15416
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_civilian_male_scared-webp.webp",
+      "source_sha": "1dc1b77e52656549633cf7c841260f1fa512945c42e38ef7d9b9073288266314",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_male_scared-webp.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_male_scared-webp.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_male_scared-webp.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\portrait_civilian_male_scared-webp.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 88330,
+      "doi_bytes": 1279791,
+      "tld_bytes": 3347984,
+      "qoi_bytes": 1279789,
+      "png_bytes": 1015423,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 3347984,
+        "ratio": 0.7982215881347656,
+        "unique_tiles": 12950
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_salt_tick.webp",
+      "source_sha": "ca5bc72ae9f800e6a8c79f271a3f4308813526a70aeff9a9ae6c43e0c294c044",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_salt_tick.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_salt_tick.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_salt_tick.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_salt_tick.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 93098,
+      "doi_bytes": 461656,
+      "tld_bytes": 1310224,
+      "qoi_bytes": 606672,
+      "png_bytes": 663112,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1310224,
+        "ratio": 0.3123817443847656,
+        "unique_tiles": 4990
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_reef_isopod.webp",
+      "source_sha": "83f92594dbdd4a1bcf70e19ec5393357005c5cae83c34590f7d574f516ea10c0",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_reef_isopod.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_reef_isopod.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_reef_isopod.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_reef_isopod.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 94586,
+      "doi_bytes": 499088,
+      "tld_bytes": 1746960,
+      "qoi_bytes": 817107,
+      "png_bytes": 805559,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1746960,
+        "ratio": 0.4165077209472656,
+        "unique_tiles": 6696
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_pupal_bomb.webp",
+      "source_sha": "8826de4025b555e45866fd9b11a4273efc1f803725f3879590400ac9d16e3e78",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_pupal_bomb.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_pupal_bomb.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_pupal_bomb.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_pupal_bomb.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 68982,
+      "doi_bytes": 353821,
+      "tld_bytes": 1339408,
+      "qoi_bytes": 629148,
+      "png_bytes": 631164,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1339408,
+        "ratio": 0.3193397521972656,
+        "unique_tiles": 5104
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_hemolymph_leech.webp",
+      "source_sha": "fa6a832d5d91bb8f576d958c9808453658b1c72175fe15ff9e63368173f3d69b",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_hemolymph_leech.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_hemolymph_leech.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_hemolymph_leech.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_hemolymph_leech.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 70110,
+      "doi_bytes": 380043,
+      "tld_bytes": 1200656,
+      "qoi_bytes": 576297,
+      "png_bytes": 579131,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1200656,
+        "ratio": 0.2862586975097656,
+        "unique_tiles": 4562
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_glass_moth.webp",
+      "source_sha": "0dcf41ce37005c21dd66ac6c95fa0bd237a3bf86b096cd760830220520537fe1",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_glass_moth.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_glass_moth.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_glass_moth.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_glass_moth.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 83474,
+      "doi_bytes": 407693,
+      "tld_bytes": 1538320,
+      "qoi_bytes": 705905,
+      "png_bytes": 705675,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1538320,
+        "ratio": 0.3667640686035156,
+        "unique_tiles": 5881
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_volcanic_termite.webp",
+      "source_sha": "0df2cc25a71842b09ec1ecb35a81783ac7772ec63f886844cdde72808604a6b7",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_volcanic_termite.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_volcanic_termite.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_volcanic_termite.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_volcanic_termite.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 70566,
+      "doi_bytes": 416470,
+      "tld_bytes": 1524240,
+      "qoi_bytes": 652795,
+      "png_bytes": 663140,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1524240,
+        "ratio": 0.3634071350097656,
+        "unique_tiles": 5826
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_amber_locust.webp",
+      "source_sha": "b52c3d01e84886edc518d66ac947dfbc7018b6e7486dc8ca30b00de1712adb83",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_amber_locust.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_amber_locust.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_amber_locust.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_amber_locust.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 86796,
+      "doi_bytes": 466515,
+      "tld_bytes": 1339664,
+      "qoi_bytes": 685789,
+      "png_bytes": 711016,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1339664,
+        "ratio": 0.3194007873535156,
+        "unique_tiles": 5105
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_spiracle_worm.webp",
+      "source_sha": "40b5aea5c06616cdc2bc400bd74e1927002432ec6781293cccf1dc9ea27a92e8",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_spiracle_worm.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_spiracle_worm.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_spiracle_worm.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_spiracle_worm.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 55496,
+      "doi_bytes": 372219,
+      "tld_bytes": 1463824,
+      "qoi_bytes": 610901,
+      "png_bytes": 556988,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1463824,
+        "ratio": 0.3490028381347656,
+        "unique_tiles": 5590
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_tracheal_eel.webp",
+      "source_sha": "fa6746d357a3e2b7aa1f60ecd4addc40603002e935f91cce55144c48506e6ae5",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_tracheal_eel.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_tracheal_eel.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_tracheal_eel.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_tracheal_eel.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 54316,
+      "doi_bytes": 382504,
+      "tld_bytes": 2149904,
+      "qoi_bytes": 685905,
+      "png_bytes": 631874,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 2149904,
+        "ratio": 0.5125770568847656,
+        "unique_tiles": 8270
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_amber_field.webp",
+      "source_sha": "96f63111a522f8bebca05d945cf32ac74d98b337d9cbc28599d0efeeab2c0b59",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_amber_field.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_amber_field.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_amber_field.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_amber_field.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 118106,
+      "doi_bytes": 582815,
+      "tld_bytes": 3698832,
+      "qoi_bytes": 1182884,
+      "png_bytes": 1143814,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3698832,
+        "ratio": 1.0033723958333334,
+        "unique_tiles": 14336
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hmbt_compound_tank.webp",
+      "source_sha": "8f1679087ce001c42a75ff62ae40365e79c2b9f5db924a0d07d3f6b7b79b3525",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_compound_tank.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_compound_tank.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_compound_tank.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\hmbt_compound_tank.png",
+      "w": 1024,
+      "h": 1024,
+      "src_bytes": 79974,
+      "doi_bytes": 432858,
+      "tld_bytes": 1254928,
+      "qoi_bytes": 579691,
+      "png_bytes": 610339,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 4194304,
+        "tld_bytes": 1254928,
+        "ratio": 0.2991981506347656,
+        "unique_tiles": 4774
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_fungal_cathedral.webp",
+      "source_sha": "5c11ff4cb6b63b45632d92ef76fa20ef75e5a6746f8608e2e41f393d23dea6c8",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_fungal_cathedral.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_fungal_cathedral.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_fungal_cathedral.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_fungal_cathedral.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 110246,
+      "doi_bytes": 1218900,
+      "tld_bytes": 3708048,
+      "qoi_bytes": 1218898,
+      "png_bytes": 1153789,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3708048,
+        "ratio": 1.0058723958333333,
+        "unique_tiles": 14372
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_tracheal_tunnel.webp",
+      "source_sha": "3a9f7fb7addf3eeed77adb4eafa7bcab9474c5f029f35bb567f4356100416fb4",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_tracheal_tunnel.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_tracheal_tunnel.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_tracheal_tunnel.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_tracheal_tunnel.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 85834,
+      "doi_bytes": 1196965,
+      "tld_bytes": 3704208,
+      "qoi_bytes": 1196963,
+      "png_bytes": 1052432,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3704208,
+        "ratio": 1.0048307291666667,
+        "unique_tiles": 14357
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_salt_flats.webp",
+      "source_sha": "9778a9f391352e0e472d66d50d22310ff0a02a06ce262fcc468ab26f151622cc",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_salt_flats.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_salt_flats.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_salt_flats.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_salt_flats.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 82240,
+      "doi_bytes": 481596,
+      "tld_bytes": 2814096,
+      "qoi_bytes": 757596,
+      "png_bytes": 713720,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 2814096,
+        "ratio": 0.7633723958333334,
+        "unique_tiles": 10880
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_glass_desert.webp",
+      "source_sha": "db07e5481d81dd600e9e31fe8b6f5e4cd10b510c5fd51de8e3ecbc13a2fed760",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_glass_desert.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_glass_desert.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_glass_desert.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_glass_desert.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 94330,
+      "doi_bytes": 499057,
+      "tld_bytes": 3686800,
+      "qoi_bytes": 1068931,
+      "png_bytes": 1032383,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3686800,
+        "ratio": 1.0001085069444444,
+        "unique_tiles": 14289
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_ash_yard.webp",
+      "source_sha": "1dc3809e7f908f26e6928a208e616d87f654996d4fedfe600d5f39f776e24646",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_ash_yard.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_ash_yard.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_ash_yard.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_ash_yard.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 71106,
+      "doi_bytes": 416958,
+      "tld_bytes": 3589776,
+      "qoi_bytes": 795273,
+      "png_bytes": 761326,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3589776,
+        "ratio": 0.9737890625,
+        "unique_tiles": 13910
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_hemolymph_sea.webp",
+      "source_sha": "7c18459fbeb99fb31b2aca7c59301418c6aa1dbeba116f64b8278bc97972d9bc",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_hemolymph_sea.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_hemolymph_sea.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_hemolymph_sea.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_hemolymph_sea.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 80526,
+      "doi_bytes": 428398,
+      "tld_bytes": 3649424,
+      "qoi_bytes": 892919,
+      "png_bytes": 890704,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3649424,
+        "ratio": 0.9899696180555555,
+        "unique_tiles": 14143
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\bg_neon_ruins.webp",
+      "source_sha": "466b6a5fe51d3716ce753ee9f5745b98df69acc5702c6ef9d09e1944e85f3dbe",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_neon_ruins.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_neon_ruins.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_neon_ruins.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\bg_neon_ruins.png",
+      "w": 1280,
+      "h": 720,
+      "src_bytes": 118234,
+      "doi_bytes": 556802,
+      "tld_bytes": 3439248,
+      "qoi_bytes": 1142335,
+      "png_bytes": 1139002,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3686400,
+        "tld_bytes": 3439248,
+        "ratio": 0.9329557291666667,
+        "unique_tiles": 13322
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\spiracle_TitleScreenRAW.jpg",
+      "source_sha": "981df29105b4ecc340ec582202dfd6b81e08effdc25fdd246b633805d7ad1502",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_TitleScreenRAW.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_TitleScreenRAW.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_TitleScreenRAW.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_TitleScreenRAW.png",
+      "w": 2386,
+      "h": 1556,
+      "src_bytes": 489745,
+      "doi_bytes": 2091489,
+      "tld_bytes": 4923538,
+      "qoi_bytes": 5092099,
+      "png_bytes": 1921437,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 14850464,
+        "tld_bytes": 4923538,
+        "ratio": 0.33154102120984236,
+        "unique_tiles": 18777
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\spiracle_splash1.jpg",
+      "source_sha": "0b558d9f52384506b2e205f8f9d443a2cdfdd192167227069f1542ff379fca6d",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash1.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash1.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash1.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash1.png",
+      "w": 2394,
+      "h": 1554,
+      "src_bytes": 658840,
+      "doi_bytes": 1051466,
+      "tld_bytes": 7944728,
+      "qoi_bytes": 3701020,
+      "png_bytes": 2943280,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 14881104,
+        "tld_bytes": 7944728,
+        "ratio": 0.5338802820005828,
+        "unique_tiles": 30577
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\spiracle_splash2.jpg",
+      "source_sha": "6ba775f81bd50526db149808e8d16c8508d97cb53f6856c3bc09675bd8d5f16e",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash2.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash2.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash2.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash2.png",
+      "w": 2394,
+      "h": 1552,
+      "src_bytes": 674827,
+      "doi_bytes": 5224447,
+      "tld_bytes": 13908672,
+      "qoi_bytes": 5224445,
+      "png_bytes": 4428360,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 14861952,
+        "tld_bytes": 13908672,
+        "ratio": 0.9358576854507402,
+        "unique_tiles": 53876
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "brag",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\spiracle_splash3.jpg",
+      "source_sha": "af123d1e46d15ac52f334b8e6592134b2185407d7f42b25430cb907548d03a80",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash3.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash3.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash3.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash3.png",
+      "w": 2398,
+      "h": 1558,
+      "src_bytes": 822867,
+      "doi_bytes": 2324801,
+      "tld_bytes": 14463000,
+      "qoi_bytes": 5937515,
+      "png_bytes": 4828151,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 14944336,
+        "tld_bytes": 14463000,
+        "ratio": 0.9677914094008593,
+        "unique_tiles": 56039
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\spiracle_splash4.jpg",
+      "source_sha": "9d8ac013dc2dca8a447fa8667729d7daa393daaf114bdad25de3e778934c31b8",
+      "house": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash4.doi",
+      "tld": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash4.tld",
+      "qoi": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash4.qoi",
+      "twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\stills\\spiracle_splash4.png",
+      "w": 2394,
+      "h": 1560,
+      "src_bytes": 755387,
+      "doi_bytes": 1898894,
+      "tld_bytes": 14088216,
+      "qoi_bytes": 6379966,
+      "png_bytes": 5050615,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 14938560,
+        "tld_bytes": 14088216,
+        "ratio": 0.9430772443930339,
+        "unique_tiles": 54575
+      },
+      "why": "both",
+      "verdicts": {
+        "doi": "better",
+        "tld": "brag",
+        "qoi": "brag"
+      }
+    }
+  ],
+  "errors": [],
+  "packed": false
+}

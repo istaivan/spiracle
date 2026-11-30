@@ -1,0 +1,455 @@
+{
+  "format": "polyasset-bridge",
+  "version": 1,
+  "written": "2026-09-04T22:35:36.746693+00:00",
+  "philosophy": "web primary \u00b7 UE5 parallel \u00b7 Electron later (same live/)",
+  "project": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21",
+  "web": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live",
+  "ue5": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5",
+  "electron": null,
+  "staging": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset",
+  "note": "CONTENT tables stay with export_bridge.mjs / Bridge CSVs. This file is ART/AUDIO only. Stable IDs (pa_*). Electron must point at the same live/ itch already hosts.",
+  "entries": [
+    {
+      "id": "pa_still_battle_scene_left_3",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_3.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_battle_scene_left_3.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_battle_scene_left_3.png",
+      "w": 1152,
+      "h": 896
+    },
+    {
+      "id": "pa_still_battle_scene_left_2",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_2.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_battle_scene_left_2.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_battle_scene_left_2.png",
+      "w": 1152,
+      "h": 896
+    },
+    {
+      "id": "pa_still_mantis_stalker-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mantis_stalker-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_mantis_stalker-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mantis_stalker-png.png",
+      "w": 844,
+      "h": 733
+    },
+    {
+      "id": "pa_still_terrain_geologic_quartz_vein",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_quartz_vein.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_geologic_quartz_vein.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_geologic_quartz_vein.png",
+      "w": 750,
+      "h": 750
+    },
+    {
+      "id": "pa_still_portrait_cartel_uniform",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_cartel_uniform.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_portrait_cartel_uniform.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait_cartel_uniform.png",
+      "w": 954,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_portrait_mercenary_female_tough-webp",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_mercenary_female_tough-webp.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_portrait_mercenary_female_tough-webp.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait_mercenary_female_tough-webp.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_relic_data_core_v3",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\relic_data_core_v3.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_relic_data_core_v3.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_relic_data_core_v3.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_military_ventilator_fan",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_military_ventilator_fan.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_military_ventilator_fan.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_military_ventilator_fan.png",
+      "w": 917,
+      "h": 924
+    },
+    {
+      "id": "pa_still_battle_scene_right_2",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_right_2.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_battle_scene_right_2.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_battle_scene_right_2.png",
+      "w": 1152,
+      "h": 896
+    },
+    {
+      "id": "pa_still_web_weaver_spider",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\web_weaver_spider.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_web_weaver_spider.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_web_weaver_spider.png",
+      "w": 876,
+      "h": 583
+    },
+    {
+      "id": "pa_still_terrain_biologic_fleshy_pod",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_fleshy_pod.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_biologic_fleshy_pod.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_biologic_fleshy_pod.png",
+      "w": 683,
+      "h": 985
+    },
+    {
+      "id": "pa_still_terrain_outpost_dry_earth",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_outpost_dry_earth.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_outpost_dry_earth.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_outpost_dry_earth.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_geologic_sandstone_arch",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_sandstone_arch.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_geologic_sandstone_arch.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_geologic_sandstone_arch.png",
+      "w": 966,
+      "h": 632
+    },
+    {
+      "id": "pa_still_mortar_shell_bug",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mortar_shell_bug.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_mortar_shell_bug.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mortar_shell_bug.png",
+      "w": 748,
+      "h": 772
+    },
+    {
+      "id": "pa_still_terrain_lava_v3",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_lava_v3.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_lava_v3.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_lava_v3.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_biologic_mycelial_network",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_mycelial_network.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_biologic_mycelial_network.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_biologic_mycelial_network.png",
+      "w": 896,
+      "h": 877
+    },
+    {
+      "id": "pa_still_battle_scene_left_1",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\battle_scene_left_1.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_battle_scene_left_1.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_battle_scene_left_1.png",
+      "w": 1152,
+      "h": 896
+    },
+    {
+      "id": "pa_still_hive_orifice_v3",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\hive_orifice_v3.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_hive_orifice_v3.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_hive_orifice_v3.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_portrait_command-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_command-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_portrait_command-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait_command-png.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_biologic_toxic_bloom",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_toxic_bloom.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_biologic_toxic_bloom.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_biologic_toxic_bloom.png",
+      "w": 1008,
+      "h": 816
+    },
+    {
+      "id": "pa_still_portrait_commander_male_senior-webp",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_commander_male_senior-webp.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_portrait_commander_male_senior-webp.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait_commander_male_senior-webp.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_portrait_analyst_uniform",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\portrait_analyst_uniform.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_portrait_analyst_uniform.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait_analyst_uniform.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_stealth_phasm_mantis",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\stealth_phasm_mantis.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_stealth_phasm_mantis.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_stealth_phasm_mantis.png",
+      "w": 869,
+      "h": 795
+    },
+    {
+      "id": "pa_still_terrain_geologic_weathered_boulder",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_weathered_boulder.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_geologic_weathered_boulder.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_geologic_weathered_boulder.png",
+      "w": 886,
+      "h": 654
+    },
+    {
+      "id": "pa_still_ground_texture-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\ground_texture-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_ground_texture-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ground_texture-png.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_infra_highway_segment",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_highway_segment.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_infra_highway_segment.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_infra_highway_segment.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_infra_road_sign_rusted",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_road_sign_rusted.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_infra_road_sign_rusted.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_infra_road_sign_rusted.png",
+      "w": 573,
+      "h": 808
+    },
+    {
+      "id": "pa_still_terrain_cavern_fungus",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_cavern_fungus.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_cavern_fungus.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_cavern_fungus.png",
+      "w": 1004,
+      "h": 975
+    },
+    {
+      "id": "pa_still_city_ruins_bg-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\city_ruins_bg-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_city_ruins_bg-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_city_ruins_bg-png.png",
+      "w": 1344,
+      "h": 768
+    },
+    {
+      "id": "pa_still_terrain_city_girder_twisted",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_city_girder_twisted.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_city_girder_twisted.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_city_girder_twisted.png",
+      "w": 1024,
+      "h": 824
+    },
+    {
+      "id": "pa_still_terrain_biologic_spore_mound",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_spore_mound.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_biologic_spore_mound.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_biologic_spore_mound.png",
+      "w": 679,
+      "h": 849
+    },
+    {
+      "id": "pa_still_terrain_biologic_glow_moss",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_biologic_glow_moss.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_biologic_glow_moss.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_biologic_glow_moss.png",
+      "w": 767,
+      "h": 695
+    },
+    {
+      "id": "pa_still_allied_apc",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\allied_apc.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_allied_apc.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_allied_apc.png",
+      "w": 910,
+      "h": 598
+    },
+    {
+      "id": "pa_still_mountain_peak_bg-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\mountain_peak_bg-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_mountain_peak_bg-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mountain_peak_bg-png.png",
+      "w": 1344,
+      "h": 768
+    },
+    {
+      "id": "pa_still_beetle_tank-png",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\beetle_tank-png.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_beetle_tank-png.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_beetle_tank-png.png",
+      "w": 895,
+      "h": 862
+    },
+    {
+      "id": "pa_still_infra_ruined_v3",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\infra_ruined_v3.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_infra_ruined_v3.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_infra_ruined_v3.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_terrain_peaks_obsidian_rock",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_peaks_obsidian_rock.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_peaks_obsidian_rock.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_peaks_obsidian_rock.png",
+      "w": 1024,
+      "h": 1010
+    },
+    {
+      "id": "pa_still_terrain_infra_street_lamp_flickering",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_infra_street_lamp_flickering.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_infra_street_lamp_flickering.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_infra_street_lamp_flickering.png",
+      "w": 275,
+      "h": 982
+    },
+    {
+      "id": "pa_still_allied_tank",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\allied_tank.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_allied_tank.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_allied_tank.png",
+      "w": 889,
+      "h": 634
+    },
+    {
+      "id": "pa_still_terrain_geologic_sedimentary_rock",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\assets\\terrain_geologic_sedimentary_rock.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_terrain_geologic_sedimentary_rock.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_terrain_geologic_sedimentary_rock.png",
+      "w": 795,
+      "h": 858
+    },
+    {
+      "id": "pa_sound_olap_spectre_72",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\invented\\olap_spectre_72.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_olap_spectre_72.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_olap_spectre_72.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_jam_hoof_8",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\invented\\jam_hoof_8.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_jam_hoof_8.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_jam_hoof_8.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_jam_tick_8",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\invented\\jam_tick_8.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_jam_tick_8.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_jam_tick_8.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_pickup_tick",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\live\\polyasset\\invented\\pickup_tick.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Spiracle The Tracheal Exodus 2026-03-21\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_pickup_tick.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_pickup_tick.wav",
+      "rate": 22050,
+      "ch": 1
+    }
+  ],
+  "errors": []
+}
